@@ -2,27 +2,19 @@
 #EXTINF:-1 tvg-name="CCTV1" group-title="🇨🇳IPV4线路",CCTV1
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV1" group-title="🇨🇳IPV4线路",CCTV1
-http://8.138.7.223/so/tool/live/20261201111516_00001.m3u8
-#EXTINF:-1 tvg-name="CCTV1" group-title="🇨🇳IPV4线路",CCTV1
 http://45.192.97.170:8880/play/265867.m3u8
 #EXTINF:-1 tvg-name="CCTV1" group-title="🇨🇳IPV4线路",CCTV1
 http://114.241.110.52:85/tsfile/live/1/1001_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="CCTV1" group-title="🇨🇳IPV4线路",CCTV1
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=cctv1
-#EXTINF:-1 tvg-name="CCTV1" group-title="🇨🇳IPV4线路",CCTV1
-http://122.136.195.178:8085/hls/1/index.m3u8
-#EXTINF:-1 tvg-name="CCTV1" group-title="🇨🇳IPV4线路",CCTV1
 http://120.237.39.10:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="CCTV1" group-title="🇨🇳IPV4线路",CCTV1
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=cctv1
+#EXTINF:-1 tvg-name="CCTV1" group-title="🇨🇳IPV4线路",CCTV1
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=cctv1
+#EXTINF:-1 tvg-name="CCTV1" group-title="🇨🇳IPV4线路",CCTV1
+http://173.208.234.146/live/cctv1.m3u8
+#EXTINF:-1 tvg-name="CCTV1" group-title="🇨🇳IPV4线路",CCTV1
 http://104.152.209.49:8181/720p/cctv1.m3u8
-#EXTINF:-1 tvg-name="CCTV1" group-title="🇨🇳IPV4线路",CCTV1
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=cctv1hd
-#EXTINF:-1 tvg-name="CCTV1" group-title="🇨🇳IPV4线路",CCTV1
-http://221.7.175.154:8445/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV1" group-title="🇨🇳IPV4线路",CCTV1
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd
-#EXTINF:-1 tvg-name="CCTV1" group-title="🇨🇳IPV4线路",CCTV1
-http://183.223.157.33:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV2" group-title="🇨🇳IPV4线路",CCTV2
 https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8
 #EXTINF:-1 tvg-name="CCTV2" group-title="🇨🇳IPV4线路",CCTV2
@@ -30,87 +22,59 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV2" group-title="🇨🇳IPV4线路",CCTV2
 http://45.192.97.170:8880/play/265868.m3u8
 #EXTINF:-1 tvg-name="CCTV2" group-title="🇨🇳IPV4线路",CCTV2
-http://112.27.5.218:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV2" group-title="🇨🇳IPV4线路",CCTV2
-http://122.136.195.178:8085/hls/2/index.m3u8
+http://8.138.7.223/so/tool/live/20261201111516_00002.m3u8
 #EXTINF:-1 tvg-name="CCTV2" group-title="🇨🇳IPV4线路",CCTV2
 http://go.kdsvip.top/ysp/cctv2
 #EXTINF:-1 tvg-name="CCTV2" group-title="🇨🇳IPV4线路",CCTV2
-http://8.138.7.223/so/tool/live/20261201111516_00002.m3u8
+http://114.241.110.52:85/tsfile/live/2/1002_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="CCTV2" group-title="🇨🇳IPV4线路",CCTV2
+http://223.78.65.165:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV2" group-title="🇨🇳IPV4线路",CCTV2
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=cctv2
 #EXTINF:-1 tvg-name="CCTV2" group-title="🇨🇳IPV4线路",CCTV2
-http://124.90.45.52:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+http://112.27.5.218:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV2" group-title="🇨🇳IPV4线路",CCTV2
-http://221.7.175.154:8445/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV2" group-title="🇨🇳IPV4线路",CCTV2
-http://114.241.110.52:85/tsfile/live/2/1002_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="CCTV2" group-title="🇨🇳IPV4线路",CCTV2
-http://120.237.39.10:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 tvg-name="CCTV2" group-title="🇨🇳IPV4线路",CCTV2
-http://183.223.157.33:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV2" group-title="🇨🇳IPV4线路",CCTV2
-http://119.39.9.8:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="CCTV3" group-title="🇨🇳IPV4线路",CCTV3
-http://112.27.145.212:9902/tsfile/live/1502_1.m3u8?key=txiptv&playlive=1&authid=0
+http://104.152.209.49:8181/720p/cctv2.m3u8
 #EXTINF:-1 tvg-name="CCTV3" group-title="🇨🇳IPV4线路",CCTV3
 http://45.192.97.170:8880/play/265869.m3u8
-#EXTINF:-1 tvg-name="CCTV3" group-title="🇨🇳IPV4线路",CCTV3
-http://114.241.110.52:85/tsfile/live/3/1003_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="CCTV3" group-title="🇨🇳IPV4线路",CCTV3
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV3" group-title="🇨🇳IPV4线路",CCTV3
 http://8.138.7.223/so/tool/live/20261201111447_00001.m3u8
-#EXTINF:-1 tvg-name="CCTV3" group-title="🇨🇳IPV4线路",CCTV3
-http://153.0.171.163:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV3" group-title="🇨🇳IPV4线路",CCTV3
-http://120.237.39.10:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 tvg-name="CCTV3" group-title="🇨🇳IPV4线路",CCTV3
-http://221.7.175.154:8445/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV3" group-title="🇨🇳IPV4线路",CCTV3
-http://173.208.234.146/live/cctv3.m3u8
-#EXTINF:-1 tvg-name="CCTV3" group-title="🇨🇳IPV4线路",CCTV3
-http://206.187.210.30/sf/yt.php?l=1&type=play&id=cctv3hd
-#EXTINF:-1 tvg-name="CCTV4" group-title="🇨🇳IPV4线路",CCTV4
-http://112.27.5.218:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV4" group-title="🇨🇳IPV4线路",CCTV4
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV4" group-title="🇨🇳IPV4线路",CCTV4
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=cctv4
-#EXTINF:-1 tvg-name="CCTV4" group-title="🇨🇳IPV4线路",CCTV4
-http://221.7.175.154:8445/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV4" group-title="🇨🇳IPV4线路",CCTV4
-http://107.150.60.122/live/cctv4hd.m3u8
-#EXTINF:-1 tvg-name="CCTV4" group-title="🇨🇳IPV4线路",CCTV4
-http://122.136.195.178:8085/hls/4/index.m3u8
+http://45.192.97.170:8880/play/265870.m3u8
 #EXTINF:-1 tvg-name="CCTV4" group-title="🇨🇳IPV4线路",CCTV4
 http://8.138.7.223/so/tool/live/20261201111447_00002.m3u8
+#EXTINF:-1 tvg-name="CCTV4" group-title="🇨🇳IPV4线路",CCTV4
+http://tv.cloudcdn.me:80/live.ts?channelId=133078&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+#EXTINF:-1 tvg-name="CCTV4" group-title="🇨🇳IPV4线路",CCTV4
+http://104.152.209.49:8181/720p/cctv4.m3u8
+#EXTINF:-1 tvg-name="CCTV4" group-title="🇨🇳IPV4线路",CCTV4
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv4k
+#EXTINF:-1 tvg-name="CCTV4" group-title="🇨🇳IPV4线路",CCTV4
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=cctv4o
+#EXTINF:-1 tvg-name="CCTV4" group-title="🇨🇳IPV4线路",CCTV4
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=cctv4m
+#EXTINF:-1 tvg-name="CCTV4" group-title="🇨🇳IPV4线路",CCTV4
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=cctv4o
 #EXTINF:-1 tvg-name="CCTV5" group-title="🇨🇳IPV4线路",CCTV5
-http://38.75.136.137:98/gslb/dsdqbv/cctv5hd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="CCTV5" group-title="🇨🇳IPV4线路",CCTV5
-http://47.103.64.145:8014/641886683
+http://112.64.108.59:7788/641886683
 #EXTINF:-1 tvg-name="CCTV5" group-title="🇨🇳IPV4线路",CCTV5
 http://114.228.118.207:7788/641886683
 #EXTINF:-1 tvg-name="CCTV5" group-title="🇨🇳IPV4线路",CCTV5
 http://124.90.45.52:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV5" group-title="🇨🇳IPV4线路",CCTV5
-http://114.241.110.52:85/tsfile/live/5/1005_1.m3u8?key=txiptv
+http://47.103.64.145:8014/641886683
 #EXTINF:-1 tvg-name="CCTV5" group-title="🇨🇳IPV4线路",CCTV5
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
+http://221.7.175.154:8445/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV5" group-title="🇨🇳IPV4线路",CCTV5
-http://bobohome.ignorelist.com:20247/migu?id=641886683
-#EXTINF:-1 tvg-name="CCTV5" group-title="🇨🇳IPV4线路",CCTV5
-http://45.192.97.170:8880/play/265871.m3u8
-#EXTINF:-1 tvg-name="CCTV5" group-title="🇨🇳IPV4线路",CCTV5
-http://8.138.7.223/so/tool/live/20261201111447_00003.m3u8
-#EXTINF:-1 tvg-name="CCTV5" group-title="🇨🇳IPV4线路",CCTV5
-http://122.136.195.178:8085/hls/5/index.m3u8
-#EXTINF:-1 tvg-name="CCTV5" group-title="🇨🇳IPV4线路",CCTV5
-http://173.208.234.146/live/cctv5.m3u8
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=cctv5hd
 #EXTINF:-1 tvg-name="CCTV5" group-title="🇨🇳IPV4线路",CCTV5
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv5hd
 #EXTINF:-1 tvg-name="CCTV5" group-title="🇨🇳IPV4线路",CCTV5
-http://221.7.175.154:8445/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
+http://61.138.99.166:1080/hls/5/index.m3u8
 #EXTINF:-1 tvg-name="CCTV5+" group-title="🇨🇳IPV4线路",CCTV5+
 http://120.211.62.180:8000/hls/18/index.m3u8
 #EXTINF:-1 tvg-name="CCTV5+" group-title="🇨🇳IPV4线路",CCTV5+
@@ -122,191 +86,153 @@ http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8
 #EXTINF:-1 tvg-name="CCTV5+" group-title="🇨🇳IPV4线路",CCTV5+
 http://114.241.110.52:85/tsfile/live/23/1023_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="CCTV5+" group-title="🇨🇳IPV4线路",CCTV5+
-http://112.64.108.59:7788/641886773
+http://107.150.60.122/live/cctv5p.m3u8
 #EXTINF:-1 tvg-name="CCTV5+" group-title="🇨🇳IPV4线路",CCTV5+
-http://45.192.97.170:8880/play/1837.m3u8
-#EXTINF:-1 tvg-name="CCTV5+" group-title="🇨🇳IPV4线路",CCTV5+
-http://173.208.234.146/live/cctv5p.m3u8
-#EXTINF:-1 tvg-name="CCTV5+" group-title="🇨🇳IPV4线路",CCTV5+
-http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv5p
 #EXTINF:-1 tvg-name="CCTV5+" group-title="🇨🇳IPV4线路",CCTV5+
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=cctv5p
 #EXTINF:-1 tvg-name="CCTV5+" group-title="🇨🇳IPV4线路",CCTV5+
-http://107.150.60.122/live/cctv5p.m3u8
-#EXTINF:-1 tvg-name="CCTV5+" group-title="🇨🇳IPV4线路",CCTV5+
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv5plusnew/600/index.m3u8?msisdn=202612182202449841cc0bf90b44e3afc8fc0c6ac1ea56&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261218220244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=218.28.233.106&SecurityKey=20261218220244&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=1d478b897f4fdd510ba2924a3a9be0d1
-#EXTINF:-1 tvg-name="CCTV6" group-title="🇨🇳IPV4线路",CCTV6
-http://8.138.7.223/so/tool/live/20261201111447_00005.m3u8
+http://173.208.234.146/live/cctv5p.m3u8
 #EXTINF:-1 tvg-name="CCTV6" group-title="🇨🇳IPV4线路",CCTV6
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
+#EXTINF:-1 tvg-name="CCTV6" group-title="🇨🇳IPV4线路",CCTV6
+http://8.138.7.223/so/tool/live/20261201111447_00005.m3u8
 #EXTINF:-1 tvg-name="CCTV6" group-title="🇨🇳IPV4线路",CCTV6
 http://45.192.97.170:8880/play/265872.m3u8
 #EXTINF:-1 tvg-name="CCTV6" group-title="🇨🇳IPV4线路",CCTV6
 http://114.241.110.52:85/tsfile/live/6/1006_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="CCTV6" group-title="🇨🇳IPV4线路",CCTV6
-http://124.90.45.52:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV6" group-title="🇨🇳IPV4线路",CCTV6
 http://122.136.195.178:8085/hls/6/index.m3u8
-#EXTINF:-1 tvg-name="CCTV6" group-title="🇨🇳IPV4线路",CCTV6
-http://38.75.136.137:98/gslb/dsdqpub/cctv6hd.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="CCTV6" group-title="🇨🇳IPV4线路",CCTV6
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd
 #EXTINF:-1 tvg-name="CCTV6" group-title="🇨🇳IPV4线路",CCTV6
 http://221.7.175.154:8445/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV6" group-title="🇨🇳IPV4线路",CCTV6
-http://120.238.84.45:9901/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=cctv6
 #EXTINF:-1 tvg-name="CCTV6" group-title="🇨🇳IPV4线路",CCTV6
-http://183.223.157.33:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+http://38.75.136.137:98/gslb/dsdqpub/cctv6hd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="CCTV6" group-title="🇨🇳IPV4线路",CCTV6
-http://116.77.33.98:44330/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="CCTV7" group-title="🇨🇳IPV4线路",CCTV7
-http://112.27.5.218:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+http://107.150.60.122/live/cctv6hd.m3u8
+#EXTINF:-1 tvg-name="CCTV6" group-title="🇨🇳IPV4线路",CCTV6
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=cctv6hd
+#EXTINF:-1 tvg-name="CCTV6" group-title="🇨🇳IPV4线路",CCTV6
+http://104.152.209.49:8181/720p/cctv6.m3u8
 #EXTINF:-1 tvg-name="CCTV7" group-title="🇨🇳IPV4线路",CCTV7
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV7" group-title="🇨🇳IPV4线路",CCTV7
-http://8.138.7.223/so/tool/live/20261201111447_00006.m3u8
-#EXTINF:-1 tvg-name="CCTV7" group-title="🇨🇳IPV4线路",CCTV7
 http://45.192.97.170:8880/play/265873.m3u8
 #EXTINF:-1 tvg-name="CCTV7" group-title="🇨🇳IPV4线路",CCTV7
-http://124.90.45.52:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+http://8.138.7.223/so/tool/live/20261201111447_00006.m3u8
 #EXTINF:-1 tvg-name="CCTV7" group-title="🇨🇳IPV4线路",CCTV7
 http://114.241.110.52:85/tsfile/live/7/1007_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="CCTV7" group-title="🇨🇳IPV4线路",CCTV7
+http://124.90.45.52:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV7" group-title="🇨🇳IPV4线路",CCTV7
 http://122.136.195.178:8085/hls/7/index.m3u8
 #EXTINF:-1 tvg-name="CCTV7" group-title="🇨🇳IPV4线路",CCTV7
+http://107.150.60.122/live/cctv7hd.m3u8
+#EXTINF:-1 tvg-name="CCTV7" group-title="🇨🇳IPV4线路",CCTV7
 http://221.7.175.154:8445/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV7" group-title="🇨🇳IPV4线路",CCTV7
-http://206.187.210.30/sf/yt.php?l=1&type=play&id=cctv7
-#EXTINF:-1 tvg-name="CCTV7" group-title="🇨🇳IPV4线路",CCTV7
-http://173.208.234.146/live/cctv7.m3u8
-#EXTINF:-1 tvg-name="CCTV7" group-title="🇨🇳IPV4线路",CCTV7
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=cctv7hd
-#EXTINF:-1 tvg-name="CCTV7" group-title="🇨🇳IPV4线路",CCTV7
-http://183.223.157.33:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV8" group-title="🇨🇳IPV4线路",CCTV8
-http://124.90.45.52:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV8" group-title="🇨🇳IPV4线路",CCTV8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV8" group-title="🇨🇳IPV4线路",CCTV8
-http://45.192.97.170:8880/play/265874.m3u8
-#EXTINF:-1 tvg-name="CCTV8" group-title="🇨🇳IPV4线路",CCTV8
 http://8.138.7.223/so/tool/live/20261201111447_00007.m3u8
 #EXTINF:-1 tvg-name="CCTV8" group-title="🇨🇳IPV4线路",CCTV8
-http://153.0.171.163:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
+http://45.192.97.170:8880/play/265874.m3u8
+#EXTINF:-1 tvg-name="CCTV8" group-title="🇨🇳IPV4线路",CCTV8
+http://122.136.195.178:8085/hls/8/index.m3u8
+#EXTINF:-1 tvg-name="CCTV8" group-title="🇨🇳IPV4线路",CCTV8
+https://ldocctvwbcdtxy.liveplay.myqcloud.com/ldocctvwbcd/cdrmldcctv8_1_hd.m3u8
+#EXTINF:-1 tvg-name="CCTV8" group-title="🇨🇳IPV4线路",CCTV8
+http://112.123.243.37:50085/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="CCTV8" group-title="🇨🇳IPV4线路",CCTV8
+http://221.7.175.154:8445/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV8" group-title="🇨🇳IPV4线路",CCTV8
 http://192.151.150.154/live/cctv8k.m3u8
 #EXTINF:-1 tvg-name="CCTV8" group-title="🇨🇳IPV4线路",CCTV8
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv8hd/1000/index.m3u8?msisdn=2026121822024537a5d8159e884c1298bd5e627ba2b9dd&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261218220245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=218.28.233.106&SecurityKey=20261218220245&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=57f35bb39b47969c5290d437e8e71a3d
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=cctv8hd
+#EXTINF:-1 tvg-name="CCTV8" group-title="🇨🇳IPV4线路",CCTV8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
+#EXTINF:-1 tvg-name="CCTV8" group-title="🇨🇳IPV4线路",CCTV8
+http://124.90.45.52:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV8" group-title="🇨🇳IPV4线路",CCTV8
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv8hd/1000/index.m3u8?msisdn=2026121922024569ec89571dca4376b5f62bdc1a7854ed&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261219220245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=218.28.233.106&SecurityKey=20261219220245&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ad18fe71437abbd72e8caadc1971f993
 #EXTINF:-1 tvg-name="CCTV9" group-title="🇨🇳IPV4线路",CCTV9
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV9" group-title="🇨🇳IPV4线路",CCTV9
-http://60.13.52.236:65500/newlive/live/hls/9/live.m3u8
-#EXTINF:-1 tvg-name="CCTV9" group-title="🇨🇳IPV4线路",CCTV9
-http://45.192.97.170:8880/play/265875.m3u8
-#EXTINF:-1 tvg-name="CCTV9" group-title="🇨🇳IPV4线路",CCTV9
-http://153.0.171.163:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV9" group-title="🇨🇳IPV4线路",CCTV9
 http://119.39.9.8:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="CCTV9" group-title="🇨🇳IPV4线路",CCTV9
-http://221.7.175.154:8445/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV9" group-title="🇨🇳IPV4线路",CCTV9
 http://114.241.110.52:85/tsfile/live/9/1009_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="CCTV9" group-title="🇨🇳IPV4线路",CCTV9
+http://60.13.52.236:65500/newlive/live/hls/9/live.m3u8
+#EXTINF:-1 tvg-name="CCTV9" group-title="🇨🇳IPV4线路",CCTV9
+http://112.123.243.37:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="CCTV9" group-title="🇨🇳IPV4线路",CCTV9
 http://192.151.150.154/live/cctv9hd.m3u8
 #EXTINF:-1 tvg-name="CCTV9" group-title="🇨🇳IPV4线路",CCTV9
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=cctv9hd
 #EXTINF:-1 tvg-name="CCTV9" group-title="🇨🇳IPV4线路",CCTV9
-http://38.75.136.137:98/gslb/dsdqbv/cctv9hd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="CCTV9" group-title="🇨🇳IPV4线路",CCTV9
-http://45.192.97.170:8880/play/1841.m3u8
-#EXTINF:-1 tvg-name="CCTV9" group-title="🇨🇳IPV4线路",CCTV9
-http://8.138.7.223/so/tool/live/20261201111447_00008.m3u8
-#EXTINF:-1 tvg-name="CCTV9" group-title="🇨🇳IPV4线路",CCTV9
 http://206.187.210.30/sf/yt.php?l=0&type=play&id=cctv9hd
-#EXTINF:-1 tvg-name="CCTV9" group-title="🇨🇳IPV4线路",CCTV9
-http://183.223.157.33:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV9" group-title="🇨🇳IPV4线路",CCTV9
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv9hd/50/index.m3u8?msisdn=202612182201169fc9a39317aa4a22897503e5e8df4a7c&mdspid=&spid=699004&netType=0&sid=5501083624&pid=2028597139&timestamp=20261218220116&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168140&ParentNodeID=-99&assertID=5501083624&client_ip=218.28.233.106&SecurityKey=20261218220116&promotionId=&mvid=5102910384&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=6626ae53e6d5702cb0bdc50363f6bb36
-#EXTINF:-1 tvg-name="CCTV10" group-title="🇨🇳IPV4线路",CCTV10
-http://124.90.45.52:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV10" group-title="🇨🇳IPV4线路",CCTV10
-http://45.192.97.170:8880/play/265876.m3u8
-#EXTINF:-1 tvg-name="CCTV10" group-title="🇨🇳IPV4线路",CCTV10
-http://112.27.5.218:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV10" group-title="🇨🇳IPV4线路",CCTV10
-http://153.0.171.163:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV10" group-title="🇨🇳IPV4线路",CCTV10
-http://114.241.110.52:85/tsfile/live/10/1010_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="CCTV10" group-title="🇨🇳IPV4线路",CCTV10
-http://116.77.33.98:44330/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="CCTV10" group-title="🇨🇳IPV4线路",CCTV10
-http://206.187.210.30/sf/yt.php?l=1&type=play&id=cctv10
-#EXTINF:-1 tvg-name="CCTV10" group-title="🇨🇳IPV4线路",CCTV10
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=cctv10
 #EXTINF:-1 tvg-name="CCTV10" group-title="🇨🇳IPV4线路",CCTV10
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV10" group-title="🇨🇳IPV4线路",CCTV10
-http://183.223.157.123:85/tsfile/live/0010_1.m3u8?key=txiptv
+http://45.192.97.170:8880/play/265876.m3u8
+#EXTINF:-1 tvg-name="CCTV10" group-title="🇨🇳IPV4线路",CCTV10
+http://122.136.195.178:8085/hls/10/index.m3u8
 #EXTINF:-1 tvg-name="CCTV10" group-title="🇨🇳IPV4线路",CCTV10
 http://221.7.175.154:8445/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV10" group-title="🇨🇳IPV4线路",CCTV10
 http://107.150.60.122/live/cctv10hd.m3u8
 #EXTINF:-1 tvg-name="CCTV10" group-title="🇨🇳IPV4线路",CCTV10
-http://120.237.39.10:9901/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&down=1
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=cctv10
 #EXTINF:-1 tvg-name="CCTV10" group-title="🇨🇳IPV4线路",CCTV10
-http://120.238.84.45:9901/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=cctv10
 #EXTINF:-1 tvg-name="CCTV10" group-title="🇨🇳IPV4线路",CCTV10
-http://183.223.157.33:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=cctv10hd
+#EXTINF:-1 tvg-name="CCTV10" group-title="🇨🇳IPV4线路",CCTV10
+http://183.223.157.123:85/tsfile/live/0010_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="CCTV10" group-title="🇨🇳IPV4线路",CCTV10
+http://223.78.65.165:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV10" group-title="🇨🇳IPV4线路",CCTV10
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv10hd/1000/index.m3u8?msisdn=2026121922011744e28b6aa5114f3bae47ade5b7fa290c&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20261219220117&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=218.28.233.106&SecurityKey=20261219220117&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=0d35fe0acee78133989f235f7c3cafc4
 #EXTINF:-1 tvg-name="CCTV11" group-title="🇨🇳IPV4线路",CCTV11
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV11" group-title="🇨🇳IPV4线路",CCTV11
+http://124.90.45.52:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV11" group-title="🇨🇳IPV4线路",CCTV11
 http://45.192.97.170:8880/play/265877.m3u8
 #EXTINF:-1 tvg-name="CCTV11" group-title="🇨🇳IPV4线路",CCTV11
-http://112.27.5.218:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+http://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/chunklist_w744036192_b1000000.m3u8
 #EXTINF:-1 tvg-name="CCTV11" group-title="🇨🇳IPV4线路",CCTV11
-http://114.241.110.52:85/tsfile/live/11/1011_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="CCTV11" group-title="🇨🇳IPV4线路",CCTV11
-http://153.0.171.163:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV11" group-title="🇨🇳IPV4线路",CCTV11
-http://124.90.45.52:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+http://122.136.195.178:8085/hls/11/index.m3u8
 #EXTINF:-1 tvg-name="CCTV11" group-title="🇨🇳IPV4线路",CCTV11
 http://124.90.45.52:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV11" group-title="🇨🇳IPV4线路",CCTV11
-http://104.152.209.49:8181/720p/cctv11.m3u8
+http://112.27.5.218:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV11" group-title="🇨🇳IPV4线路",CCTV11
+http://107.150.60.122/live/cctv11hd.m3u8
 #EXTINF:-1 tvg-name="CCTV11" group-title="🇨🇳IPV4线路",CCTV11
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=cctv11hd
 #EXTINF:-1 tvg-name="CCTV11" group-title="🇨🇳IPV4线路",CCTV11
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=cctv11hd
-#EXTINF:-1 tvg-name="CCTV12" group-title="🇨🇳IPV4线路",CCTV12
-http://153.0.171.163:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV12" group-title="🇨🇳IPV4线路",CCTV12
-http://116.77.33.98:44330/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
+http://192.151.150.154/live/cctv11hd.m3u8
+#EXTINF:-1 tvg-name="CCTV11" group-title="🇨🇳IPV4线路",CCTV11
+http://116.77.33.98:44330/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="CCTV11" group-title="🇨🇳IPV4线路",CCTV11
+http://173.208.234.146/live/cctv11.m3u8
+#EXTINF:-1 tvg-name="CCTV11" group-title="🇨🇳IPV4线路",CCTV11
+http://111.61.236.247:9081/hls/11/index.m3u8
+#EXTINF:-1 tvg-name="CCTV11" group-title="🇨🇳IPV4线路",CCTV11
+http://120.238.84.45:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV12" group-title="🇨🇳IPV4线路",CCTV12
 http://60.13.52.236:65500/newlive/live/hls/12/live.m3u8
 #EXTINF:-1 tvg-name="CCTV12" group-title="🇨🇳IPV4线路",CCTV12
-http://124.90.45.52:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV12" group-title="🇨🇳IPV4线路",CCTV12
-http://45.192.97.170:8880/play/265878.m3u8
-#EXTINF:-1 tvg-name="CCTV12" group-title="🇨🇳IPV4线路",CCTV12
-http://206.187.210.30/sf/yt.php?l=1&type=play&id=cctv12
+http://114.241.110.52:85/tsfile/live/12/1012_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="CCTV12" group-title="🇨🇳IPV4线路",CCTV12
 http://206.187.210.30/sf/yt.php?l=0&type=play&id=cctv12
 #EXTINF:-1 tvg-name="CCTV12" group-title="🇨🇳IPV4线路",CCTV12
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=cctv12
 #EXTINF:-1 tvg-name="CCTV12" group-title="🇨🇳IPV4线路",CCTV12
-http://122.136.195.178:8085/hls/12/index.m3u8
+http://104.152.209.49:8181/720p/cctv12.m3u8
 #EXTINF:-1 tvg-name="CCTV12" group-title="🇨🇳IPV4线路",CCTV12
-http://183.223.157.123:85/tsfile/live/0012_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="CCTV12" group-title="🇨🇳IPV4线路",CCTV12
-http://112.27.5.218:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV12" group-title="🇨🇳IPV4线路",CCTV12
-http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="CCTV12" group-title="🇨🇳IPV4线路",CCTV12
-http://221.7.175.154:8445/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV12" group-title="🇨🇳IPV4线路",CCTV12
-http://120.238.84.45:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV12" group-title="🇨🇳IPV4线路",CCTV12
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv12hd/50/index.m3u8?msisdn=202612182202459758c4e142f743b0a084f6880bdedf87&mdspid=&spid=699004&netType=0&sid=5501083627&pid=2028597139&timestamp=20261218220245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168185&ParentNodeID=-99&assertID=5501083627&client_ip=218.28.233.106&SecurityKey=20261218220245&promotionId=&mvid=5102910389&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=6fae6381903469d7bd70bc24a4465c23
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv12hd/50/index.m3u8?msisdn=20261219220245df18e6d7376f4b9ea545f7fe63c400dc&mdspid=&spid=699004&netType=0&sid=5501083627&pid=2028597139&timestamp=20261219220245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168185&ParentNodeID=-99&assertID=5501083627&client_ip=218.28.233.106&SecurityKey=20261219220245&promotionId=&mvid=5102910389&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=d057e4be9c22349b469128aea41d4a6f
 #EXTINF:-1 tvg-name="CCTV13" group-title="🇨🇳IPV4线路",CCTV13
 https://event.pull.hebtv.com/jishi/cp1.m3u8
 #EXTINF:-1 tvg-name="CCTV13" group-title="🇨🇳IPV4线路",CCTV13
@@ -318,231 +244,211 @@ http://8.138.7.223/so/tool/live/20261201111447_00012.m3u8
 #EXTINF:-1 tvg-name="CCTV13" group-title="🇨🇳IPV4线路",CCTV13
 http://45.192.97.170:8880/play/265879.m3u8
 #EXTINF:-1 tvg-name="CCTV13" group-title="🇨🇳IPV4线路",CCTV13
-http://122.136.195.178:8085/hls/13/index.m3u8
-#EXTINF:-1 tvg-name="CCTV13" group-title="🇨🇳IPV4线路",CCTV13
 http://124.90.45.52:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV13" group-title="🇨🇳IPV4线路",CCTV13
+http://122.136.195.178:8085/hls/13/index.m3u8
 #EXTINF:-1 tvg-name="CCTV13" group-title="🇨🇳IPV4线路",CCTV13
 http://cfss.cc/cdn/dy/cctv_video.flv
 #EXTINF:-1 tvg-name="CCTV13" group-title="🇨🇳IPV4线路",CCTV13
 http://120.238.84.45:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV13" group-title="🇨🇳IPV4线路",CCTV13
+http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="CCTV13" group-title="🇨🇳IPV4线路",CCTV13
+http://221.7.175.154:8445/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV13" group-title="🇨🇳IPV4线路",CCTV13
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=cctv13
 #EXTINF:-1 tvg-name="CCTV13" group-title="🇨🇳IPV4线路",CCTV13
-http://153.0.171.163:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=cctv13
 #EXTINF:-1 tvg-name="CCTV13" group-title="🇨🇳IPV4线路",CCTV13
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=cctv13hd
+https://epg.pw/stream/5d3d047c64e44d0a24dc33e5700e579457201d2960036b43819bd930a0bb76a7.m3u8
 #EXTINF:-1 tvg-name="CCTV13" group-title="🇨🇳IPV4线路",CCTV13
-http://119.39.9.8:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/cctv13/1000/index.m3u8?msisdn=20261219220245dead21adba9c4a68bdb6a95a70f2f71c&mdspid=&spid=699004&netType=0&sid=2202208864&pid=2028597139&timestamp=20261219220245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608807423&ParentNodeID=-99&assertID=2202208864&client_ip=218.28.233.106&SecurityKey=20261219220245&promotionId=&mvid=2202208864&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=aceb1f0856098bd6c81343e0d9c62835
 #EXTINF:-1 tvg-name="CCTV14" group-title="🇨🇳IPV4线路",CCTV14
 https://event.pull.hebtv.com/jishi/cp2.m3u8
 #EXTINF:-1 tvg-name="CCTV14" group-title="🇨🇳IPV4线路",CCTV14
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
+http://124.90.45.52:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV14" group-title="🇨🇳IPV4线路",CCTV14
-http://122.136.195.178:8085/hls/14/index.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV14" group-title="🇨🇳IPV4线路",CCTV14
 http://114.241.110.52:85/tsfile/live/14/1014_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="CCTV14" group-title="🇨🇳IPV4线路",CCTV14
-http://153.0.171.163:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
+http://122.136.195.178:8085/hls/14/index.m3u8
 #EXTINF:-1 tvg-name="CCTV14" group-title="🇨🇳IPV4线路",CCTV14
 http://107.150.60.122/live/cctv14hd.m3u8
 #EXTINF:-1 tvg-name="CCTV14" group-title="🇨🇳IPV4线路",CCTV14
-http://124.90.45.52:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV14" group-title="🇨🇳IPV4线路",CCTV14
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd
 #EXTINF:-1 tvg-name="CCTV14" group-title="🇨🇳IPV4线路",CCTV14
-http://120.238.84.45:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=cctv14hd
 #EXTINF:-1 tvg-name="CCTV15" group-title="🇨🇳IPV4线路",CCTV15
 http://120.211.62.180:8000/hls/15/index.m3u8
 #EXTINF:-1 tvg-name="CCTV15" group-title="🇨🇳IPV4线路",CCTV15
 http://112.27.5.218:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV15" group-title="🇨🇳IPV4线路",CCTV15
-http://114.241.110.52:85/tsfile/live/15/1015_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="CCTV15" group-title="🇨🇳IPV4线路",CCTV15
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV15" group-title="🇨🇳IPV4线路",CCTV15
 http://45.192.97.170:8880/play/265881.m3u8
 #EXTINF:-1 tvg-name="CCTV15" group-title="🇨🇳IPV4线路",CCTV15
-http://8.138.7.223/so/tool/live/20261201111447_00014.m3u8
+http://119.39.9.8:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="CCTV15" group-title="🇨🇳IPV4线路",CCTV15
 http://122.136.195.178:8085/hls/15/index.m3u8
 #EXTINF:-1 tvg-name="CCTV15" group-title="🇨🇳IPV4线路",CCTV15
-http://153.0.171.163:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
+http://114.241.110.52:85/tsfile/live/15/1015_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="CCTV15" group-title="🇨🇳IPV4线路",CCTV15
 http://124.90.45.52:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV15" group-title="🇨🇳IPV4线路",CCTV15
-http://119.39.9.8:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="CCTV15" group-title="🇨🇳IPV4线路",CCTV15
-http://104.152.209.49:8181/720p/cctv15.m3u8
-#EXTINF:-1 tvg-name="CCTV15" group-title="🇨🇳IPV4线路",CCTV15
-http://183.223.157.33:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV15" group-title="🇨🇳IPV4线路",CCTV15
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv15hd/50/index.m3u8?msisdn=20261218220245565c4262f2294cdcb8b4d8af92759fcd&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20261218220245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=218.28.233.106&SecurityKey=20261218220245&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8ed65ccff8a2a127059dc59f70956e52
+http://116.77.33.98:44330/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="CCTV16" group-title="🇨🇳IPV4线路",CCTV16
+http://173.208.234.146/live/cctv16.m3u8
 #EXTINF:-1 tvg-name="CCTV16" group-title="🇨🇳IPV4线路",CCTV16
 http://112.27.5.218:9901/tsfile/live/faacts/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV16" group-title="🇨🇳IPV4线路",CCTV16
-http://173.208.212.130:8181/1080p/cctv16.m3u8
+http://122.136.195.178:8085/hls/16/index.m3u8
 #EXTINF:-1 tvg-name="CCTV16" group-title="🇨🇳IPV4线路",CCTV16
-http://38.75.136.137:98/gslb/dsdqbv/cctv164k.m3u8?auth=test20251009
+http://116.77.33.98:44330/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="CCTV16" group-title="🇨🇳IPV4线路",CCTV16
-http://198.204.228.26/live/cctv164k.m3u8
-#EXTINF:-1 tvg-name="CCTV16" group-title="🇨🇳IPV4线路",CCTV16
-http://192.151.150.154/live/cctv164k.m3u8
-#EXTINF:-1 tvg-name="CCTV16" group-title="🇨🇳IPV4线路",CCTV16
-http://38.75.136.137:98/gslb/dsdqpub/cctv16hd.m3u8?auth=testpub
+http://107.150.60.122/live/cctv164k.m3u8
 #EXTINF:-1 tvg-name="CCTV16" group-title="🇨🇳IPV4线路",CCTV16
 http://107.150.60.122/live/cctv16hd.m3u8
 #EXTINF:-1 tvg-name="CCTV16" group-title="🇨🇳IPV4线路",CCTV16
-http://104.152.209.49:8181/720p/cctv16.m3u8
+http://173.208.212.130:8181/1080p/cctv16.m3u8
+#EXTINF:-1 tvg-name="CCTV16" group-title="🇨🇳IPV4线路",CCTV16
+http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="CCTV16" group-title="🇨🇳IPV4线路",CCTV16
+http://38.75.136.137:98/gslb/dsdqbv/cctv164k.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="CCTV16" group-title="🇨🇳IPV4线路",CCTV16
+https://epg.pw/stream/c1beb2abcba5aef09c2f58efc3ca84b76de2c7b9cf60762b0d79772d9e70d454.m3u8
+#EXTINF:-1 tvg-name="CCTV16" group-title="🇨🇳IPV4线路",CCTV16
+http://38.75.136.137:98/gslb/dsdqpub/cctv16hd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="CCTV16" group-title="🇨🇳IPV4线路",CCTV16
 http://198.204.228.26/live/cctv16hd.m3u8
 #EXTINF:-1 tvg-name="CCTV16" group-title="🇨🇳IPV4线路",CCTV16
-http://206.187.210.30/sf/yt.php?l=1&type=play&id=cctv16hd
+http://198.204.228.26/live/cctv164k.m3u8
 #EXTINF:-1 tvg-name="CCTV16" group-title="🇨🇳IPV4线路",CCTV16
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv16hd
 #EXTINF:-1 tvg-name="CCTV17" group-title="🇨🇳IPV4线路",CCTV17
-http://112.27.5.218:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV17" group-title="🇨🇳IPV4线路",CCTV17
-http://122.136.195.178:8085/hls/17/index.m3u8
+http://113.195.172.192:1808/hls/42/index.m3u8
 #EXTINF:-1 tvg-name="CCTV17" group-title="🇨🇳IPV4线路",CCTV17
 http://45.192.97.170:8880/play/265882.m3u8
-#EXTINF:-1 tvg-name="CCTV17" group-title="🇨🇳IPV4线路",CCTV17
-http://113.195.172.192:1808/hls/42/index.m3u8
 #EXTINF:-1 tvg-name="CCTV17" group-title="🇨🇳IPV4线路",CCTV17
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV17" group-title="🇨🇳IPV4线路",CCTV17
 http://8.138.7.223/so/tool/live/20261201111447_00015.m3u8
 #EXTINF:-1 tvg-name="CCTV17" group-title="🇨🇳IPV4线路",CCTV17
-http://221.7.175.154:8445/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
+http://112.27.5.218:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV17" group-title="🇨🇳IPV4线路",CCTV17
-http://192.151.150.154/live/cctv17hd.m3u8
-#EXTINF:-1 tvg-name="CCTV17" group-title="🇨🇳IPV4线路",CCTV17
-http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009
+http://38.75.136.137:98/gslb/dsdqpub/cctv17hd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="CCTV17" group-title="🇨🇳IPV4线路",CCTV17
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=cctv17hd
 #EXTINF:-1 tvg-name="CCTV17" group-title="🇨🇳IPV4线路",CCTV17
-http://218.104.239.114:9901/tsfile/live/0019_2.m3u8?key=txiptv&playlive=1&authid=0
+http://192.151.150.154/live/cctv17hd.m3u8
+#EXTINF:-1 tvg-name="CCTV17" group-title="🇨🇳IPV4线路",CCTV17
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv17hd/50/index.m3u8?msisdn=20261219220245d1cfbf5b368b46c3a42058110adbbeb7&mdspid=&spid=699004&netType=0&sid=5501083631&pid=2028597139&timestamp=20261219220245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168256&ParentNodeID=-99&assertID=5501083631&client_ip=218.28.233.106&SecurityKey=20261219220245&promotionId=&mvid=5102910396&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=705cfe59dc06af99069d95ddd5fec8f7
 #EXTINF:-1 tvg-name="北京卫视" group-title="🇨🇳IPV4线路",北京卫视
 http://120.211.62.180:8000/hls/35/index.m3u8
 #EXTINF:-1 tvg-name="北京卫视" group-title="🇨🇳IPV4线路",北京卫视
-http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009
+http://38.75.136.137:98/gslb/dsdqpub/bjwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="北京卫视" group-title="🇨🇳IPV4线路",北京卫视
 http://45.192.97.170:8880/play/265884.m3u8
 #EXTINF:-1 tvg-name="北京卫视" group-title="🇨🇳IPV4线路",北京卫视
-http://111.61.236.247:9081/hls/28/index.m3u8
-#EXTINF:-1 tvg-name="北京卫视" group-title="🇨🇳IPV4线路",北京卫视
 http://124.90.45.52:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="北京卫视" group-title="🇨🇳IPV4线路",北京卫视
-http://206.187.210.30/sf/yt.php?l=1&type=play&id=bjws
-#EXTINF:-1 tvg-name="北京卫视" group-title="🇨🇳IPV4线路",北京卫视
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=bjws
-#EXTINF:-1 tvg-name="北京卫视" group-title="🇨🇳IPV4线路",北京卫视
-http://120.237.39.10:9901/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 tvg-name="北京卫视" group-title="🇨🇳IPV4线路",北京卫视
-http://120.238.84.45:9901/tsfile/live/1050_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="北京卫视" group-title="🇨🇳IPV4线路",北京卫视
 http://36.136.38.87:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="北京卫视" group-title="🇨🇳IPV4线路",北京卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd
+http://107.150.60.122/live/bjwshd.m3u8
 #EXTINF:-1 tvg-name="北京卫视" group-title="🇨🇳IPV4线路",北京卫视
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=bjwshd
+http://111.61.236.247:9081/hls/28/index.m3u8
 #EXTINF:-1 tvg-name="北京卫视" group-title="🇨🇳IPV4线路",北京卫视
 http://198.204.228.26/live/bjwshd.m3u8
-#EXTINF:-1 tvg-name="天津卫视" group-title="🇨🇳IPV4线路",天津卫视
-http://60.13.52.236:65500/newlive/live/hls/28/live.m3u8
-#EXTINF:-1 tvg-name="天津卫视" group-title="🇨🇳IPV4线路",天津卫视
-http://45.192.97.170:8880/play/265900.m3u8
+#EXTINF:-1 tvg-name="北京卫视" group-title="🇨🇳IPV4线路",北京卫视
+http://120.237.39.10:9901/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="天津卫视" group-title="🇨🇳IPV4线路",天津卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8
 #EXTINF:-1 tvg-name="天津卫视" group-title="🇨🇳IPV4线路",天津卫视
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=tjws
-#EXTINF:-1 tvg-name="天津卫视" group-title="🇨🇳IPV4线路",天津卫视
-http://206.187.210.30/sf/yt.php?l=1&type=play&id=tjws
+http://45.192.97.170:8880/play/265900.m3u8
 #EXTINF:-1 tvg-name="天津卫视" group-title="🇨🇳IPV4线路",天津卫视
 http://124.90.45.52:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="天津卫视" group-title="🇨🇳IPV4线路",天津卫视
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=tjwshd
+http://go.kdsvip.top/ysp/tjws
 #EXTINF:-1 tvg-name="天津卫视" group-title="🇨🇳IPV4线路",天津卫视
-http://112.123.243.37:50085/tsfile/live/0128_1.m3u8?key=txiptv&playlive=0&authid=0
+https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8
+#EXTINF:-1 tvg-name="天津卫视" group-title="🇨🇳IPV4线路",天津卫视
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=tjws
+#EXTINF:-1 tvg-name="天津卫视" group-title="🇨🇳IPV4线路",天津卫视
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=tjws
+#EXTINF:-1 tvg-name="天津卫视" group-title="🇨🇳IPV4线路",天津卫视
+http://60.13.52.236:65500/newlive/live/hls/28/live.m3u8
+#EXTINF:-1 tvg-name="天津卫视" group-title="🇨🇳IPV4线路",天津卫视
+http://111.61.236.247:9081/hls/29/index.m3u8
+#EXTINF:-1 tvg-name="天津卫视" group-title="🇨🇳IPV4线路",天津卫视
+http://27.129.145.110:4433/hls/29/index.m3u8
+#EXTINF:-1 tvg-name="天津卫视" group-title="🇨🇳IPV4线路",天津卫视
+http://221.7.175.154:8445/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="天津卫视" group-title="🇨🇳IPV4线路",天津卫视
 http://218.13.139.26:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="天津卫视" group-title="🇨🇳IPV4线路",天津卫视
-http://119.39.9.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjwshd
 #EXTINF:-1 tvg-name="天津卫视" group-title="🇨🇳IPV4线路",天津卫视
 http://120.237.39.10:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="天津卫视" group-title="🇨🇳IPV4线路",天津卫视
 http://45.192.97.170:8880/play/1591.m3u8
+#EXTINF:-1 tvg-name="天津卫视" group-title="🇨🇳IPV4线路",天津卫视
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=tjwshd
 #EXTINF:-1 tvg-name="河北卫视" group-title="🇨🇳IPV4线路",河北卫视
 http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
 #EXTINF:-1 tvg-name="河北卫视" group-title="🇨🇳IPV4线路",河北卫视
 https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1854721069&k=ca557faf4d869ca5959ee951a3da2817
 #EXTINF:-1 tvg-name="河北卫视" group-title="🇨🇳IPV4线路",河北卫视
-http://45.192.97.170:8880/play/265905.m3u8
-#EXTINF:-1 tvg-name="河北卫视" group-title="🇨🇳IPV4线路",河北卫视
 http://60.13.52.236:65500/newlive/live/hls/34/live.m3u8
 #EXTINF:-1 tvg-name="河北卫视" group-title="🇨🇳IPV4线路",河北卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8
-#EXTINF:-1 tvg-name="河北卫视" group-title="🇨🇳IPV4线路",河北卫视
 http://go.kdsvip.top/ysp/hbws
+#EXTINF:-1 tvg-name="河北卫视" group-title="🇨🇳IPV4线路",河北卫视
+http://222.89.19.120:808/hls/42/index.m3u8
+#EXTINF:-1 tvg-name="河北卫视" group-title="🇨🇳IPV4线路",河北卫视
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=hews
+#EXTINF:-1 tvg-name="河北卫视" group-title="🇨🇳IPV4线路",河北卫视
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=hews
 #EXTINF:-1 tvg-name="河北卫视" group-title="🇨🇳IPV4线路",河北卫视
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=hewshd
 #EXTINF:-1 tvg-name="河北卫视" group-title="🇨🇳IPV4线路",河北卫视
 http://222.223.41.27:8888/hls/16/index.m3u8
 #EXTINF:-1 tvg-name="河北卫视" group-title="🇨🇳IPV4线路",河北卫视
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=hews
-#EXTINF:-1 tvg-name="河北卫视" group-title="🇨🇳IPV4线路",河北卫视
-http://206.187.210.30/sf/yt.php?l=1&type=play&id=hews
-#EXTINF:-1 tvg-name="河北卫视" group-title="🇨🇳IPV4线路",河北卫视
 http://107.150.60.122/live/hewshd.m3u8
 #EXTINF:-1 tvg-name="河北卫视" group-title="🇨🇳IPV4线路",河北卫视
 http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="河北卫视" group-title="🇨🇳IPV4线路",河北卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd
-#EXTINF:-1 tvg-name="河北卫视" group-title="🇨🇳IPV4线路",河北卫视
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=hewshd
-#EXTINF:-1 tvg-name="河北卫视" group-title="🇨🇳IPV4线路",河北卫视
-http://124.90.45.52:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="山西卫视" group-title="🇨🇳IPV4线路",山西卫视
-http://112.92.129.96:9898/hls/59/index.m3u8
 #EXTINF:-1 tvg-name="山西卫视" group-title="🇨🇳IPV4线路",山西卫视
 http://222.89.19.39:808/hls/56/index.m3u8
 #EXTINF:-1 tvg-name="山西卫视" group-title="🇨🇳IPV4线路",山西卫视
-http://60.13.52.236:65500/newlive/live/hls/47/live.m3u8
-#EXTINF:-1 tvg-name="山西卫视" group-title="🇨🇳IPV4线路",山西卫视
-http://go.kdsvip.top/ysp/sxiws
-#EXTINF:-1 tvg-name="山西卫视" group-title="🇨🇳IPV4线路",山西卫视
-http://153.0.171.163:9901/tsfile/live/1043_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="山西卫视" group-title="🇨🇳IPV4线路",山西卫视
-http://hbhyjq.ufyct.com:1088/hls/56/index.m3u8
-#EXTINF:-1 tvg-name="山西卫视" group-title="🇨🇳IPV4线路",山西卫视
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=sxws
-#EXTINF:-1 tvg-name="山西卫视" group-title="🇨🇳IPV4线路",山西卫视
-http://173.208.212.130:8181/1080p/sxwshd.m3u8
-#EXTINF:-1 tvg-name="山西卫视" group-title="🇨🇳IPV4线路",山西卫视
-http://120.238.84.45:9901/tsfile/live/1071_1.m3u8?key=txiptv&playlive=1&authid=0
+http://222.89.19.120:808/hls/56/index.m3u8
 #EXTINF:-1 tvg-name="山西卫视" group-title="🇨🇳IPV4线路",山西卫视
 http://111.61.236.247:9081/hls/47/index.m3u8
 #EXTINF:-1 tvg-name="山西卫视" group-title="🇨🇳IPV4线路",山西卫视
-http://107.150.60.122/live/sxwshd.m3u8
+http://hbhyjq.ufyct.com:1088/hls/56/index.m3u8
+#EXTINF:-1 tvg-name="山西卫视" group-title="🇨🇳IPV4线路",山西卫视
+http://go.kdsvip.top/ysp/sxiws
+#EXTINF:-1 tvg-name="山西卫视" group-title="🇨🇳IPV4线路",山西卫视
+http://112.92.129.96:9898/hls/59/index.m3u8
 #EXTINF:-1 tvg-name="山西卫视" group-title="🇨🇳IPV4线路",山西卫视
 http://58.56.162.102:4466/newlive/live/hls/32/live.m3u8
 #EXTINF:-1 tvg-name="山西卫视" group-title="🇨🇳IPV4线路",山西卫视
-http://198.204.228.26/live/sxwshd.m3u8
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=sxws
 #EXTINF:-1 tvg-name="山西卫视" group-title="🇨🇳IPV4线路",山西卫视
-http://218.13.170.98:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="山西卫视" group-title="🇨🇳IPV4线路",山西卫视
-http://192.151.150.154/live/sxwshd.m3u8
+http://173.208.212.130:8181/1080p/sxwshd.m3u8
 #EXTINF:-1 tvg-name="山西卫视" group-title="🇨🇳IPV4线路",山西卫视
 http://173.208.212.130:8181/720p/sxwshd.m3u8
 #EXTINF:-1 tvg-name="山西卫视" group-title="🇨🇳IPV4线路",山西卫视
-http://124.90.45.52:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0
+http://107.150.60.122/live/sxwshd.m3u8
 #EXTINF:-1 tvg-name="山西卫视" group-title="🇨🇳IPV4线路",山西卫视
-http://206.187.210.30/sf/yt.php?l=1&type=play&id=sxws
-#EXTINF:-1 tvg-name="内蒙古卫视" group-title="🇨🇳IPV4线路",内蒙古卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NEIMENGGU/G_NEIMENGGU.m3u8
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=sxwshd
+#EXTINF:-1 tvg-name="山西卫视" group-title="🇨🇳IPV4线路",山西卫视
+http://120.238.84.45:9901/tsfile/live/1071_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="山西卫视" group-title="🇨🇳IPV4线路",山西卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sxwshd
+#EXTINF:-1 tvg-name="山西卫视" group-title="🇨🇳IPV4线路",山西卫视
+http://124.90.45.52:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="内蒙古卫视" group-title="🇨🇳IPV4线路",内蒙古卫视
 http://8.138.7.223/so/tool/live/20261201111421_00011.m3u8
 #EXTINF:-1 tvg-name="内蒙古卫视" group-title="🇨🇳IPV4线路",内蒙古卫视
-http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NEIMENGGU/G_NEIMENGGU.m3u8
 #EXTINF:-1 tvg-name="内蒙古卫视" group-title="🇨🇳IPV4线路",内蒙古卫视
 http://121.57.88.206:898/hls/19/index.m3u8
 #EXTINF:-1 tvg-name="内蒙古卫视" group-title="🇨🇳IPV4线路",内蒙古卫视
@@ -550,225 +456,177 @@ http://go.kdsvip.top/ysp/nmgws
 #EXTINF:-1 tvg-name="内蒙古卫视" group-title="🇨🇳IPV4线路",内蒙古卫视
 http://120.198.86.186:9901/tsfile/live/1085_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="内蒙古卫视" group-title="🇨🇳IPV4线路",内蒙古卫视
-http://118.193.115.2:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="内蒙古卫视" group-title="🇨🇳IPV4线路",内蒙古卫视
 http://111.61.236.247:9081/hls/48/index.m3u8
 #EXTINF:-1 tvg-name="内蒙古卫视" group-title="🇨🇳IPV4线路",内蒙古卫视
 http://107.150.60.122/live/nmgws.m3u8
 #EXTINF:-1 tvg-name="内蒙古卫视" group-title="🇨🇳IPV4线路",内蒙古卫视
+http://38.75.136.137:98/gslb/dsdqbv/nmgws.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="🇨🇳IPV4线路",内蒙古卫视
+http://118.193.115.2:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="🇨🇳IPV4线路",内蒙古卫视
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=nmgws
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="🇨🇳IPV4线路",内蒙古卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws
-#EXTINF:-1 tvg-name="内蒙古卫视" group-title="🇨🇳IPV4线路",内蒙古卫视
-http://38.75.136.137:98/gslb/dsdqpub/nmgws.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="内蒙古卫视" group-title="🇨🇳IPV4线路",内蒙古卫视
-http://198.204.228.26/live/nmgws.m3u8
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="🇨🇳IPV4线路",辽宁卫视
-http://124.90.45.52:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
+http://114.241.110.52:85/tsfile/live/31/1031_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="🇨🇳IPV4线路",辽宁卫视
 http://60.13.52.236:65500/newlive/live/hls/29/live.m3u8
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="🇨🇳IPV4线路",辽宁卫视
+http://124.90.45.52:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="🇨🇳IPV4线路",辽宁卫视
 http://60.13.52.236:65500/newlive/live/hls/40/live.m3u8
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="🇨🇳IPV4线路",辽宁卫视
-http://go.kdsvip.top/ysp/lnws
-#EXTINF:-1 tvg-name="辽宁卫视" group-title="🇨🇳IPV4线路",辽宁卫视
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=lnws
-#EXTINF:-1 tvg-name="辽宁卫视" group-title="🇨🇳IPV4线路",辽宁卫视
-http://218.13.139.26:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="辽宁卫视" group-title="🇨🇳IPV4线路",辽宁卫视
-http://38.75.136.137:98/gslb/dsdqbv/lnwshd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="辽宁卫视" group-title="🇨🇳IPV4线路",辽宁卫视
-http://192.151.150.154/live/lnwshd.m3u8
-#EXTINF:-1 tvg-name="辽宁卫视" group-title="🇨🇳IPV4线路",辽宁卫视
-http://111.61.236.247:9081/hls/30/index.m3u8
-#EXTINF:-1 tvg-name="吉林卫视" group-title="🇨🇳IPV4线路",吉林卫视
-http://60.13.52.236:65500/newlive/live/hls/41/live.m3u8
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=lnwshd
 #EXTINF:-1 tvg-name="吉林卫视" group-title="🇨🇳IPV4线路",吉林卫视
 http://45.192.97.170:8880/play/265906.m3u8
 #EXTINF:-1 tvg-name="吉林卫视" group-title="🇨🇳IPV4线路",吉林卫视
-http://go.kdsvip.top/ysp/jlws
-#EXTINF:-1 tvg-name="吉林卫视" group-title="🇨🇳IPV4线路",吉林卫视
-http://124.90.45.52:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
 #EXTINF:-1 tvg-name="吉林卫视" group-title="🇨🇳IPV4线路",吉林卫视
 http://222.89.19.39:808/hls/51/index.m3u8
 #EXTINF:-1 tvg-name="吉林卫视" group-title="🇨🇳IPV4线路",吉林卫视
-http://113.25.252.226:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
+http://36.136.38.87:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="吉林卫视" group-title="🇨🇳IPV4线路",吉林卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
+http://114.241.110.52:85/tsfile/live/47/1047_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="吉林卫视" group-title="🇨🇳IPV4线路",吉林卫视
+http://124.90.45.52:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="吉林卫视" group-title="🇨🇳IPV4线路",吉林卫视
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=jlws
 #EXTINF:-1 tvg-name="吉林卫视" group-title="🇨🇳IPV4线路",吉林卫视
 http://222.223.41.27:8888/hls/47/index.m3u8
 #EXTINF:-1 tvg-name="吉林卫视" group-title="🇨🇳IPV4线路",吉林卫视
+http://60.13.52.236:65500/newlive/live/hls/41/live.m3u8
+#EXTINF:-1 tvg-name="吉林卫视" group-title="🇨🇳IPV4线路",吉林卫视
 http://38.75.136.137:98/gslb/dsdqpub/jlwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="吉林卫视" group-title="🇨🇳IPV4线路",吉林卫视
-http://107.150.60.122/live/jlwshd.m3u8
-#EXTINF:-1 tvg-name="吉林卫视" group-title="🇨🇳IPV4线路",吉林卫视
-http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="吉林卫视" group-title="🇨🇳IPV4线路",吉林卫视
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=jlwshd
 #EXTINF:-1 tvg-name="吉林卫视" group-title="🇨🇳IPV4线路",吉林卫视
 http://49.87.154.246:85/tsfile/live/0116_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="吉林卫视" group-title="🇨🇳IPV4线路",吉林卫视
-http://cssbyd.imwork.net:8082/hls/41/index.m3u8
-#EXTINF:-1 tvg-name="吉林卫视" group-title="🇨🇳IPV4线路",吉林卫视
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=jlwshd
 #EXTINF:-1 tvg-name="吉林卫视" group-title="🇨🇳IPV4线路",吉林卫视
-http://45.192.97.170:8880/play/1608.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="🇨🇳IPV4线路",黑龙江卫视
 http://60.13.52.236:65500/newlive/live/hls/25/live.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="🇨🇳IPV4线路",黑龙江卫视
-http://45.192.97.170:8880/play/265891.m3u8
-#EXTINF:-1 tvg-name="黑龙江卫视" group-title="🇨🇳IPV4线路",黑龙江卫视
 http://go.kdsvip.top/ysp/hljws
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="🇨🇳IPV4线路",黑龙江卫视
-https://idclive.hljtv.com:4430/live/hljws_own.m3u8
+http://107.150.60.122/live/hljwshd.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="🇨🇳IPV4线路",黑龙江卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
+http://111.61.236.247:9081/hls/34/index.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="🇨🇳IPV4线路",黑龙江卫视
-http://222.89.19.39:808/hls/36/index.m3u8
+http://120.40.39.246:352/newlive/live/hls/38/live.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="🇨🇳IPV4线路",黑龙江卫视
-http://206.187.210.30/sf/yt.php?l=1&type=play&id=hljws
-#EXTINF:-1 tvg-name="黑龙江卫视" group-title="🇨🇳IPV4线路",黑龙江卫视
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=hljws
-#EXTINF:-1 tvg-name="黑龙江卫视" group-title="🇨🇳IPV4线路",黑龙江卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd
-#EXTINF:-1 tvg-name="黑龙江卫视" group-title="🇨🇳IPV4线路",黑龙江卫视
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=hljwshd
-#EXTINF:-1 tvg-name="黑龙江卫视" group-title="🇨🇳IPV4线路",黑龙江卫视
-http://hbhyjq.ufyct.com:1088/hls/43/index.m3u8
-#EXTINF:-1 tvg-name="黑龙江卫视" group-title="🇨🇳IPV4线路",黑龙江卫视
-http://124.90.45.52:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
+http://36.110.54.118:866/hls/25/index.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="🇨🇳IPV4线路",黑龙江卫视
 http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="🇨🇳IPV4线路",东方卫视
-http://hlsztemgsplive.miguvideo.com:8080/wd_r4/dfl/dongfangwshd/600/index.m3u8?msisdn=20261218220248f9642907554c451fa7c3fb7902553661&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261218220248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=218.28.233.106&SecurityKey=20261218220248&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=375fcce35dd6e8442523e98ff64667df
-#EXTINF:-1 tvg-name="东方卫视" group-title="🇨🇳IPV4线路",东方卫视
-http://116.77.33.98:44330/tsfile/live/0107_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="东方卫视" group-title="🇨🇳IPV4线路",东方卫视
 http://124.90.45.52:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="东方卫视" group-title="🇨🇳IPV4线路",东方卫视
-http://206.187.210.30/sf/yt.php?l=1&type=play&id=dfws
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="🇨🇳IPV4线路",东方卫视
 http://45.192.97.170:8880/play/265903.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="🇨🇳IPV4线路",东方卫视
 http://206.187.210.30/sf/yt.php?l=0&type=play&id=dfws
 #EXTINF:-1 tvg-name="东方卫视" group-title="🇨🇳IPV4线路",东方卫视
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=dfws
+#EXTINF:-1 tvg-name="东方卫视" group-title="🇨🇳IPV4线路",东方卫视
+http://198.204.228.26/live/dfwshd.m3u8
+#EXTINF:-1 tvg-name="东方卫视" group-title="🇨🇳IPV4线路",东方卫视
+http://38.75.136.137:98/gslb/dsdqpub/dfwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="东方卫视" group-title="🇨🇳IPV4线路",东方卫视
 http://173.208.212.130:8181/720p/dfws.m3u8
+#EXTINF:-1 tvg-name="东方卫视" group-title="🇨🇳IPV4线路",东方卫视
+http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="东方卫视" group-title="🇨🇳IPV4线路",东方卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd
+#EXTINF:-1 tvg-name="东方卫视" group-title="🇨🇳IPV4线路",东方卫视
+http://111.61.236.247:9081/hls/40/index.m3u8
 #EXTINF:-1 tvg-name="江苏卫视" group-title="🇨🇳IPV4线路",江苏卫视
 http://124.90.45.52:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="江苏卫视" group-title="🇨🇳IPV4线路",江苏卫视
-http://173.208.212.130:8181/1080p/jswshd.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8
+#EXTINF:-1 tvg-name="江苏卫视" group-title="🇨🇳IPV4线路",江苏卫视
+http://45.192.97.170:8880/play/265894.m3u8
+#EXTINF:-1 tvg-name="江苏卫视" group-title="🇨🇳IPV4线路",江苏卫视
+https://stream2.jlntv.cn/sytv/sd/live.m3u8
+#EXTINF:-1 tvg-name="江苏卫视" group-title="🇨🇳IPV4线路",江苏卫视
+http://45.192.97.170:8880/play/1561.m3u8
+#EXTINF:-1 tvg-name="江苏卫视" group-title="🇨🇳IPV4线路",江苏卫视
+http://198.204.228.26/live/jswshd.m3u8
 #EXTINF:-1 tvg-name="江苏卫视" group-title="🇨🇳IPV4线路",江苏卫视
 http://107.150.60.122/live/jswshd.m3u8
-#EXTINF:-1 tvg-name="江苏卫视" group-title="🇨🇳IPV4线路",江苏卫视
-http://221.7.175.154:8445/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="江苏卫视" group-title="🇨🇳IPV4线路",江苏卫视
-http://120.40.39.246:352/newlive/live/hls/31/live.m3u8
-#EXTINF:-1 tvg-name="江苏卫视" group-title="🇨🇳IPV4线路",江苏卫视
-http://116.77.33.98:44330/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="江苏卫视" group-title="🇨🇳IPV4线路",江苏卫视
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=jsws
-#EXTINF:-1 tvg-name="江苏卫视" group-title="🇨🇳IPV4线路",江苏卫视
-http://218.104.239.114:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="江苏卫视" group-title="🇨🇳IPV4线路",江苏卫视
-http://45.192.97.170:8880/play/1677.m3u8
-#EXTINF:-1 tvg-name="江苏卫视" group-title="🇨🇳IPV4线路",江苏卫视
-http://192.151.150.154/live/jswshd.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" group-title="🇨🇳IPV4线路",浙江卫视
 http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" group-title="🇨🇳IPV4线路",浙江卫视
-https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8
-#EXTINF:-1 tvg-name="浙江卫视" group-title="🇨🇳IPV4线路",浙江卫视
-http://124.90.45.52:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="浙江卫视" group-title="🇨🇳IPV4线路",浙江卫视
 http://222.90.21.30:9901/hls/21/index.m3u8
-#EXTINF:-1 tvg-name="浙江卫视" group-title="🇨🇳IPV4线路",浙江卫视
-http://206.187.210.30/sf/yt.php?l=1&type=play&id=zjws
-#EXTINF:-1 tvg-name="浙江卫视" group-title="🇨🇳IPV4线路",浙江卫视
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=zjws
-#EXTINF:-1 tvg-name="浙江卫视" group-title="🇨🇳IPV4线路",浙江卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHEJIANG-HQ/G_ZHEJIANG-HQ.m3u8
-#EXTINF:-1 tvg-name="浙江卫视" group-title="🇨🇳IPV4线路",浙江卫视
-http://45.192.97.170:8880/play/11749.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" group-title="🇨🇳IPV4线路",浙江卫视
 https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" group-title="🇨🇳IPV4线路",浙江卫视
-http://45.192.97.170:8880/play/1671.m3u8
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=zjws
+#EXTINF:-1 tvg-name="浙江卫视" group-title="🇨🇳IPV4线路",浙江卫视
+http://107.150.60.122/live/zjwshd.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" group-title="🇨🇳IPV4线路",浙江卫视
+http://116.77.33.98:44330/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="浙江卫视" group-title="🇨🇳IPV4线路",浙江卫视
+http://45.192.97.170:8880/play/265902.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" group-title="🇨🇳IPV4线路",浙江卫视
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=zjwshd
+#EXTINF:-1 tvg-name="浙江卫视" group-title="🇨🇳IPV4线路",浙江卫视
+http://45.192.97.170:8880/play/1600.m3u8
 #EXTINF:-1 tvg-name="安徽卫视" group-title="🇨🇳IPV4线路",安徽卫视
 http://114.241.110.52:85/tsfile/live/29/1029_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="安徽卫视" group-title="🇨🇳IPV4线路",安徽卫视
 http://124.90.45.52:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="安徽卫视" group-title="🇨🇳IPV4线路",安徽卫视
-http://go.kdsvip.top/ysp/ahws
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=ahws
 #EXTINF:-1 tvg-name="安徽卫视" group-title="🇨🇳IPV4线路",安徽卫视
 http://206.187.210.30/sf/yt.php?l=0&type=play&id=ahws
 #EXTINF:-1 tvg-name="安徽卫视" group-title="🇨🇳IPV4线路",安徽卫视
 http://60.13.52.236:65500/newlive/live/hls/33/live.m3u8
 #EXTINF:-1 tvg-name="安徽卫视" group-title="🇨🇳IPV4线路",安徽卫视
 http://116.77.33.98:44330/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="安徽卫视" group-title="🇨🇳IPV4线路",安徽卫视
+http://45.192.97.170:8880/play/265883.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" group-title="🇨🇳IPV4线路",安徽卫视
+http://107.150.60.122/live/ahwshd.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" group-title="🇨🇳IPV4线路",安徽卫视
+http://123.138.216.44:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="东南卫视" group-title="🇨🇳IPV4线路",东南卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8
 #EXTINF:-1 tvg-name="东南卫视" group-title="🇨🇳IPV4线路",东南卫视
 http://60.13.52.236:65500/newlive/live/hls/35/live.m3u8
 #EXTINF:-1 tvg-name="东南卫视" group-title="🇨🇳IPV4线路",东南卫视
-http://124.90.45.52:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="东南卫视" group-title="🇨🇳IPV4线路",东南卫视
-http://107.150.60.122/live/dnwshd.m3u8
-#EXTINF:-1 tvg-name="东南卫视" group-title="🇨🇳IPV4线路",东南卫视
-http://38.75.136.137:98/gslb/dsdqbv/dnwshd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="东南卫视" group-title="🇨🇳IPV4线路",东南卫视
 http://61.138.99.166:10080/hls/88/index.m3u8
 #EXTINF:-1 tvg-name="东南卫视" group-title="🇨🇳IPV4线路",东南卫视
-http://38.75.136.137:98/gslb/dsdqpub/dnwshd.m3u8?auth=testpub
+http://36.136.38.87:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="东南卫视" group-title="🇨🇳IPV4线路",东南卫视
+http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+#EXTINF:-1 tvg-name="东南卫视" group-title="🇨🇳IPV4线路",东南卫视
+http://124.90.45.52:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="东南卫视" group-title="🇨🇳IPV4线路",东南卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd
 #EXTINF:-1 tvg-name="东南卫视" group-title="🇨🇳IPV4线路",东南卫视
 http://114.241.110.52:85/tsfile/live/43/1043_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="东南卫视" group-title="🇨🇳IPV4线路",东南卫视
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=dnwshd
-#EXTINF:-1 tvg-name="东南卫视" group-title="🇨🇳IPV4线路",东南卫视
-http://173.208.212.130:8181/720p/dnwshd.m3u8
-#EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
-http://222.223.41.27:8888/hls/38/index.m3u8
 #EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
 http://45.192.97.170:8880/play/265895.m3u8
 #EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
-http://60.13.52.236:65500/newlive/live/hls/30/live.m3u8
-#EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8
 #EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
-http://222.89.19.39:808/hls/43/index.m3u8
-#EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
-http://114.241.110.52:85/tsfile/live/37/1037_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
-http://116.77.33.98:44330/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
-http://206.187.210.30/sf/yt.php?l=1&type=play&id=jxws
-#EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=jxws
-#EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
-http://198.204.228.26/live/jxwshd.m3u8
-#EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
-http://173.208.212.130:8181/720p/jxwshd.m3u8
-#EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
-http://38.75.136.137:98/gslb/dsdqpub/jxwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
-http://124.90.45.52:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
-http://107.150.60.122/live/jxwshd.m3u8
-#EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
-http://120.237.39.10:9901/tsfile/live/1061_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
-http://221.7.175.154:8445/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
-http://27.129.145.110:4433/hls/36/index.m3u8
+http://45.192.97.170:8880/play/1562.m3u8
 #EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
 http://go.kdsvip.top/ysp/jxws
 #EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd
+http://60.13.52.236:65500/newlive/live/hls/48/live.m3u8
+#EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
+http://119.39.9.8:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=jxws
+#EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=jxws
 #EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
 http://173.208.212.130:8181/1080p/jxwshd.m3u8
 #EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
 http://192.151.150.154/live/jxwshd.m3u8
 #EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
-http://118.193.115.2:9901/tsfile/live/0138_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳IPV4线路",江西卫视
-http://206.187.210.30/sf/yt.php?l=1&type=play&id=jxwshd
-#EXTINF:-1 tvg-name="山东卫视" group-title="🇨🇳IPV4线路",山东卫视
-http://124.90.45.52:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=jxwshd
 #EXTINF:-1 tvg-name="山东卫视" group-title="🇨🇳IPV4线路",山东卫视
 http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
 #EXTINF:-1 tvg-name="山东卫视" group-title="🇨🇳IPV4线路",山东卫视
@@ -776,83 +634,95 @@ http://206.187.210.30/sf/yt.php?l=0&type=play&id=sdws
 #EXTINF:-1 tvg-name="山东卫视" group-title="🇨🇳IPV4线路",山东卫视
 http://116.77.33.98:44330/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="河南卫视" group-title="🇨🇳IPV4线路",河南卫视
-http://124.90.45.52:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
+https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=985ebb910dd1e9ad9603ffd7670bd155&wsTime=1791183481
+#EXTINF:-1 tvg-name="河南卫视" group-title="🇨🇳IPV4线路",河南卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8
+#EXTINF:-1 tvg-name="河南卫视" group-title="🇨🇳IPV4线路",河南卫视
+http://119.39.9.8:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="河南卫视" group-title="🇨🇳IPV4线路",河南卫视
+http://lxajh.top/tv/hn.php?id=hnws
+#EXTINF:-1 tvg-name="河南卫视" group-title="🇨🇳IPV4线路",河南卫视
+http://182.91.124.224:8801/tsfile/live/1063_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="河南卫视" group-title="🇨🇳IPV4线路",河南卫视
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=hawshd
 #EXTINF:-1 tvg-name="河南卫视" group-title="🇨🇳IPV4线路",河南卫视
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=haws
 #EXTINF:-1 tvg-name="河南卫视" group-title="🇨🇳IPV4线路",河南卫视
 http://206.187.210.30/sf/yt.php?l=0&type=play&id=haws
 #EXTINF:-1 tvg-name="河南卫视" group-title="🇨🇳IPV4线路",河南卫视
-http://120.237.39.10:9901/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 tvg-name="河南卫视" group-title="🇨🇳IPV4线路",河南卫视
-http://182.91.124.224:8801/tsfile/live/1063_1.m3u8?key=txiptv&playlive=0&authid=0
+http://107.150.60.122/live/hawshd.m3u8
 #EXTINF:-1 tvg-name="河南卫视" group-title="🇨🇳IPV4线路",河南卫视
 http://45.192.97.170:8880/play/1564.m3u8
+#EXTINF:-1 tvg-name="河南卫视" group-title="🇨🇳IPV4线路",河南卫视
+http://120.237.39.10:9901/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-name="河南卫视" group-title="🇨🇳IPV4线路",河南卫视
+http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="湖北卫视" group-title="🇨🇳IPV4线路",湖北卫视
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/hubeiwshd/1000/index.m3u8?msisdn=202612182202089f513cd90fee4e18860e8350809e9f69&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261218220208&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=218.28.233.106&SecurityKey=20261218220208&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=f5467fef28ec693d256c73bb1654895b
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=hbws
 #EXTINF:-1 tvg-name="湖北卫视" group-title="🇨🇳IPV4线路",湖北卫视
 http://60.13.52.236:65500/newlive/live/hls/26/live.m3u8
-#EXTINF:-1 tvg-name="湖北卫视" group-title="🇨🇳IPV4线路",湖北卫视
-http://go.kdsvip.top/ysp/hubws
-#EXTINF:-1 tvg-name="湖北卫视" group-title="🇨🇳IPV4线路",湖北卫视
-http://120.238.84.45:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="湖南卫视" group-title="🇨🇳IPV4线路",湖南卫视
 http://antvlive.ab5c6921.cdnviet.com/antv/playlist.m3u8
 #EXTINF:-1 tvg-name="湖南卫视" group-title="🇨🇳IPV4线路",湖南卫视
-http://173.208.212.130:8181/720p/hnws.m3u8
-#EXTINF:-1 tvg-name="湖南卫视" group-title="🇨🇳IPV4线路",湖南卫视
-http://45.192.97.170:8880/play/98110.m3u8
-#EXTINF:-1 tvg-name="湖南卫视" group-title="🇨🇳IPV4线路",湖南卫视
-http://38.75.136.137:98/gslb/dsdqpub/hnws4k.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="湖南卫视" group-title="🇨🇳IPV4线路",湖南卫视
-http://45.192.97.170:8880/play/1589.m3u8
+http://107.150.60.122/live/hnwshd.m3u8
 #EXTINF:-1 tvg-name="广东卫视" group-title="🇨🇳IPV4线路",广东卫视
 http://124.90.45.52:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广东卫视" group-title="🇨🇳IPV4线路",广东卫视
-https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4
-#EXTINF:-1 tvg-name="广东卫视" group-title="🇨🇳IPV4线路",广东卫视
-http://mg.hmysapp.cn:177/gdtv.php?id=43
-#EXTINF:-1 tvg-name="广东卫视" group-title="🇨🇳IPV4线路",广东卫视
-http://206.187.210.30/sf/yt.php?l=1&type=play&id=gdws
-#EXTINF:-1 tvg-name="广东卫视" group-title="🇨🇳IPV4线路",广东卫视
 http://45.192.97.170:8880/play/265886.m3u8
 #EXTINF:-1 tvg-name="广东卫视" group-title="🇨🇳IPV4线路",广东卫视
-http://198.204.228.26/live/gdwshd.m3u8
-#EXTINF:-1 tvg-name="广东卫视" group-title="🇨🇳IPV4线路",广东卫视
-http://173.208.212.130:8181/720p/gdwshd.m3u8
+https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4
 #EXTINF:-1 tvg-name="广东卫视" group-title="🇨🇳IPV4线路",广东卫视
 http://112.123.243.37:50085/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="广东卫视" group-title="🇨🇳IPV4线路",广东卫视
+http://221.7.175.154:8445/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广东卫视" group-title="🇨🇳IPV4线路",广东卫视
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=gdws
+#EXTINF:-1 tvg-name="广东卫视" group-title="🇨🇳IPV4线路",广东卫视
 http://107.150.60.122/live/gdwshd.m3u8
 #EXTINF:-1 tvg-name="广东卫视" group-title="🇨🇳IPV4线路",广东卫视
-http://hbhyjq.ufyct.com:1088/hls/52/index.m3u8
-#EXTINF:-1 tvg-name="广东卫视" group-title="🇨🇳IPV4线路",广东卫视
-http://221.7.175.154:8445/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+http://173.208.212.130:8181/720p/gdwshd.m3u8
 #EXTINF:-1 tvg-name="广东卫视" group-title="🇨🇳IPV4线路",广东卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdwshd
 #EXTINF:-1 tvg-name="深圳卫视" group-title="🇨🇳IPV4线路",深圳卫视
-http://114.241.110.52:85/tsfile/live/39/1039_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="深圳卫视" group-title="🇨🇳IPV4线路",深圳卫视
 http://206.187.210.30/sf/yt.php?l=0&type=play&id=szws
 #EXTINF:-1 tvg-name="深圳卫视" group-title="🇨🇳IPV4线路",深圳卫视
-http://124.90.45.52:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="深圳卫视" group-title="🇨🇳IPV4线路",深圳卫视
-http://45.192.97.170:8880/play/265907.m3u8
+http://114.241.110.52:85/tsfile/live/39/1039_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="深圳卫视" group-title="🇨🇳IPV4线路",深圳卫视
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=szws
+#EXTINF:-1 tvg-name="深圳卫视" group-title="🇨🇳IPV4线路",深圳卫视
+http://124.90.45.52:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广西卫视" group-title="🇨🇳IPV4线路",广西卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8
+http://124.90.45.52:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广西卫视" group-title="🇨🇳IPV4线路",广西卫视
 http://60.13.52.236:65500/newlive/live/hls/42/live.m3u8
 #EXTINF:-1 tvg-name="广西卫视" group-title="🇨🇳IPV4线路",广西卫视
+http://go.kdsvip.top/ysp/gxws
+#EXTINF:-1 tvg-name="广西卫视" group-title="🇨🇳IPV4线路",广西卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8
+#EXTINF:-1 tvg-name="广西卫视" group-title="🇨🇳IPV4线路",广西卫视
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=gxws
+#EXTINF:-1 tvg-name="广西卫视" group-title="🇨🇳IPV4线路",广西卫视
 http://107.150.60.122/live/gxwshd.m3u8
+#EXTINF:-1 tvg-name="广西卫视" group-title="🇨🇳IPV4线路",广西卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxwshd
+#EXTINF:-1 tvg-name="广西卫视" group-title="🇨🇳IPV4线路",广西卫视
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=gxws
+#EXTINF:-1 tvg-name="广西卫视" group-title="🇨🇳IPV4线路",广西卫视
+http://36.136.38.87:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广西卫视" group-title="🇨🇳IPV4线路",广西卫视
+http://120.238.84.45:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="海南卫视" group-title="🇨🇳IPV4线路",海南卫视
+http://222.89.19.120:808/hls/57/index.m3u8
 #EXTINF:-1 tvg-name="海南卫视" group-title="🇨🇳IPV4线路",海南卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8
 #EXTINF:-1 tvg-name="海南卫视" group-title="🇨🇳IPV4线路",海南卫视
 http://45.192.97.170:8880/play/265889.m3u8
 #EXTINF:-1 tvg-name="海南卫视" group-title="🇨🇳IPV4线路",海南卫视
-http://222.89.19.39:808/hls/57/index.m3u8
-#EXTINF:-1 tvg-name="海南卫视" group-title="🇨🇳IPV4线路",海南卫视
 http://123.207.224.130:123/hainan/hainan.php?id=hnws
+#EXTINF:-1 tvg-name="海南卫视" group-title="🇨🇳IPV4线路",海南卫视
+http://go.kdsvip.top/ysp/hainws
+#EXTINF:-1 tvg-name="海南卫视" group-title="🇨🇳IPV4线路",海南卫视
+http://61.138.99.166:10080/hls/99/index.m3u8
 #EXTINF:-1 tvg-name="海南卫视" group-title="🇨🇳IPV4线路",海南卫视
 http://206.187.210.30/sf/yt.php?l=0&type=play&id=lywshd
 #EXTINF:-1 tvg-name="海南卫视" group-title="🇨🇳IPV4线路",海南卫视
@@ -860,231 +730,199 @@ http://206.187.210.30/sf/yt.php?l=0&type=play&id=lyws
 #EXTINF:-1 tvg-name="海南卫视" group-title="🇨🇳IPV4线路",海南卫视
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=lyws
 #EXTINF:-1 tvg-name="海南卫视" group-title="🇨🇳IPV4线路",海南卫视
-http://61.138.99.166:10080/hls/99/index.m3u8
+http://58.56.162.102:4466/newlive/live/hls/30/live.m3u8
 #EXTINF:-1 tvg-name="重庆卫视" group-title="🇨🇳IPV4线路",重庆卫视
 http://124.90.45.52:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="重庆卫视" group-title="🇨🇳IPV4线路",重庆卫视
-http://60.13.52.236:65500/newlive/live/hls/37/live.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8
+#EXTINF:-1 tvg-name="重庆卫视" group-title="🇨🇳IPV4线路",重庆卫视
+http://45.192.97.170:8880/play/265885.m3u8
 #EXTINF:-1 tvg-name="重庆卫视" group-title="🇨🇳IPV4线路",重庆卫视
 http://114.241.110.52:85/tsfile/live/42/1042_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="重庆卫视" group-title="🇨🇳IPV4线路",重庆卫视
-http://120.237.39.10:9901/tsfile/live/1066_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 tvg-name="重庆卫视" group-title="🇨🇳IPV4线路",重庆卫视
-http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/chongqing/1000/index.m3u8?msisdn=2026121822024939b0bb38a6704ab5beb17b1166b231b7&mdspid=&spid=600697&netType=0&sid=5910022305&pid=2028597139&timestamp=20261218220249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=738910914&ParentNodeID=-99&assertID=5910022305&client_ip=218.28.233.106&SecurityKey=20261218220249&promotionId=&mvid=5900004329&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=9466e09675ff606b713c1e98ea8a9a3c
-#EXTINF:-1 tvg-name="重庆卫视" group-title="🇨🇳IPV4线路",重庆卫视
-http://116.77.33.98:44330/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="重庆卫视" group-title="🇨🇳IPV4线路",重庆卫视
 http://go.kdsvip.top/ysp/cqws
+#EXTINF:-1 tvg-name="重庆卫视" group-title="🇨🇳IPV4线路",重庆卫视
+http://60.13.52.236:65500/newlive/live/hls/37/live.m3u8
+#EXTINF:-1 tvg-name="重庆卫视" group-title="🇨🇳IPV4线路",重庆卫视
+http://107.150.60.122/live/cqwshd.m3u8
+#EXTINF:-1 tvg-name="重庆卫视" group-title="🇨🇳IPV4线路",重庆卫视
+http://192.151.150.154/live/cqwshd.m3u8
+#EXTINF:-1 tvg-name="四川卫视" group-title="🇨🇳IPV4线路",四川卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
 #EXTINF:-1 tvg-name="四川卫视" group-title="🇨🇳IPV4线路",四川卫视
 http://45.192.97.170:8880/play/265899.m3u8
 #EXTINF:-1 tvg-name="四川卫视" group-title="🇨🇳IPV4线路",四川卫视
-http://180.113.167.105:60001/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="四川卫视" group-title="🇨🇳IPV4线路",四川卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
+http://45.192.97.170:8880/play/1555.m3u8
 #EXTINF:-1 tvg-name="四川卫视" group-title="🇨🇳IPV4线路",四川卫视
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=scws
 #EXTINF:-1 tvg-name="四川卫视" group-title="🇨🇳IPV4线路",四川卫视
 http://206.187.210.30/sf/yt.php?l=0&type=play&id=scws
 #EXTINF:-1 tvg-name="四川卫视" group-title="🇨🇳IPV4线路",四川卫视
-http://107.150.60.122/live/scwshd.m3u8
+http://119.39.9.8:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="四川卫视" group-title="🇨🇳IPV4线路",四川卫视
-http://107.150.60.122/live/scws4k.m3u8
+http://218.13.139.26:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="四川卫视" group-title="🇨🇳IPV4线路",四川卫视
-http://120.237.39.10:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&down=1
+http://180.113.167.105:60001/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="四川卫视" group-title="🇨🇳IPV4线路",四川卫视
-http://198.204.228.26/live/scws4k.m3u8
-#EXTINF:-1 tvg-name="四川卫视" group-title="🇨🇳IPV4线路",四川卫视
-http://116.77.33.98:44330/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=scwshd
 #EXTINF:-1 tvg-name="四川卫视" group-title="🇨🇳IPV4线路",四川卫视
 http://173.208.212.130:8181/720p/scws4k.m3u8
-#EXTINF:-1 tvg-name="贵州卫视" group-title="🇨🇳IPV4线路",贵州卫视
-http://60.13.52.236:65500/newlive/live/hls/31/live.m3u8
+#EXTINF:-1 tvg-name="四川卫视" group-title="🇨🇳IPV4线路",四川卫视
+http://www.taoli.website:23234/rtp/239.3.1.29:8288
+#EXTINF:-1 tvg-name="四川卫视" group-title="🇨🇳IPV4线路",四川卫视
+http://45.192.97.170:8880/play/1638.m3u8
 #EXTINF:-1 tvg-name="贵州卫视" group-title="🇨🇳IPV4线路",贵州卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8
 #EXTINF:-1 tvg-name="贵州卫视" group-title="🇨🇳IPV4线路",贵州卫视
-http://45.192.97.170:8880/play/265888.m3u8
+http://124.90.45.52:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="贵州卫视" group-title="🇨🇳IPV4线路",贵州卫视
+http://45.192.97.170:8880/play/1570.m3u8
+#EXTINF:-1 tvg-name="贵州卫视" group-title="🇨🇳IPV4线路",贵州卫视
+http://222.223.41.27:8888/hls/39/index.m3u8
+#EXTINF:-1 tvg-name="贵州卫视" group-title="🇨🇳IPV4线路",贵州卫视
+http://27.129.145.110:4433/hls/37/index.m3u8
 #EXTINF:-1 tvg-name="贵州卫视" group-title="🇨🇳IPV4线路",贵州卫视
 http://206.187.210.30/sf/yt.php?l=0&type=play&id=gzws
 #EXTINF:-1 tvg-name="贵州卫视" group-title="🇨🇳IPV4线路",贵州卫视
+http://60.13.52.236:65500/newlive/live/hls/31/live.m3u8
+#EXTINF:-1 tvg-name="贵州卫视" group-title="🇨🇳IPV4线路",贵州卫视
 http://173.208.212.130:8181/1080p/gzwshd.m3u8
-#EXTINF:-1 tvg-name="贵州卫视" group-title="🇨🇳IPV4线路",贵州卫视
-http://107.150.60.122/live/gzwshd.m3u8
-#EXTINF:-1 tvg-name="贵州卫视" group-title="🇨🇳IPV4线路",贵州卫视
-http://192.151.150.154/live/gzwshd.m3u8
-#EXTINF:-1 tvg-name="贵州卫视" group-title="🇨🇳IPV4线路",贵州卫视
-http://198.204.228.26/live/gzwshd.m3u8
-#EXTINF:-1 tvg-name="贵州卫视" group-title="🇨🇳IPV4线路",贵州卫视
-http://218.104.239.114:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="贵州卫视" group-title="🇨🇳IPV4线路",贵州卫视
 http://206.187.210.30/sf/yt.php?l=0&type=play&id=gzwshd
 #EXTINF:-1 tvg-name="贵州卫视" group-title="🇨🇳IPV4线路",贵州卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd
+http://198.204.228.26/live/gzwshd.m3u8
 #EXTINF:-1 tvg-name="贵州卫视" group-title="🇨🇳IPV4线路",贵州卫视
-http://124.90.45.52:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="贵州卫视" group-title="🇨🇳IPV4线路",贵州卫视
-http://206.187.210.30/sf/yt.php?l=1&type=play&id=gzwshd
-#EXTINF:-1 tvg-name="贵州卫视" group-title="🇨🇳IPV4线路",贵州卫视
-http://36.136.38.87:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
+http://192.151.150.154/live/gzwshd.m3u8
 #EXTINF:-1 tvg-name="云南卫视" group-title="🇨🇳IPV4线路",云南卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8
 #EXTINF:-1 tvg-name="云南卫视" group-title="🇨🇳IPV4线路",云南卫视
-http://112.123.243.37:50085/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="云南卫视" group-title="🇨🇳IPV4线路",云南卫视
-http://45.192.97.170:8880/play/265901.m3u8
+http://120.238.84.45:9901/tsfile/live/1069_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="云南卫视" group-title="🇨🇳IPV4线路",云南卫视
 http://60.13.52.236:65500/newlive/live/hls/43/live.m3u8
 #EXTINF:-1 tvg-name="云南卫视" group-title="🇨🇳IPV4线路",云南卫视
-http://go.kdsvip.top/ysp/wnws
-#EXTINF:-1 tvg-name="云南卫视" group-title="🇨🇳IPV4线路",云南卫视
-http://124.90.45.52:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
+http://36.136.38.87:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="云南卫视" group-title="🇨🇳IPV4线路",云南卫视
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=ynws
+#EXTINF:-1 tvg-name="云南卫视" group-title="🇨🇳IPV4线路",云南卫视
+http://111.61.236.247:9081/hls/32/index.m3u8
 #EXTINF:-1 tvg-name="云南卫视" group-title="🇨🇳IPV4线路",云南卫视
 http://206.187.210.30/sf/yt.php?l=0&type=play&id=ynws
 #EXTINF:-1 tvg-name="云南卫视" group-title="🇨🇳IPV4线路",云南卫视
 http://107.150.60.122/live/ynwshd.m3u8
 #EXTINF:-1 tvg-name="云南卫视" group-title="🇨🇳IPV4线路",云南卫视
-http://198.204.228.26/live/ynwshd.m3u8
+http://192.151.150.154/live/ynwshd.m3u8
 #EXTINF:-1 tvg-name="云南卫视" group-title="🇨🇳IPV4线路",云南卫视
-http://119.39.9.8:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=ynwshd
 #EXTINF:-1 tvg-name="云南卫视" group-title="🇨🇳IPV4线路",云南卫视
-http://36.136.38.87:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd
 #EXTINF:-1 tvg-name="云南卫视" group-title="🇨🇳IPV4线路",云南卫视
-http://120.238.84.45:9901/tsfile/live/1069_1.m3u8?key=txiptv&playlive=1&authid=0
+http://45.192.97.170:8880/play/1684.m3u8
 #EXTINF:-1 tvg-name="云南卫视" group-title="🇨🇳IPV4线路",云南卫视
-http://111.61.236.247:9081/hls/32/index.m3u8
-#EXTINF:-1 tvg-name="云南卫视" group-title="🇨🇳IPV4线路",云南卫视
-http://173.208.212.130:8181/720p/ynwshd.m3u8
-#EXTINF:-1 tvg-name="云南卫视" group-title="🇨🇳IPV4线路",云南卫视
-http://221.226.51.220:50081/newlive/live/hls/33/live.m3u8
-#EXTINF:-1 tvg-name="西藏卫视" group-title="🇨🇳IPV4线路",西藏卫视
-http://60.13.52.236:65500/newlive/live/hls/45/live.m3u8
+http://38.75.136.137:98/gslb/dsdqbv/ynwshd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="西藏卫视" group-title="🇨🇳IPV4线路",西藏卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8
 #EXTINF:-1 tvg-name="西藏卫视" group-title="🇨🇳IPV4线路",西藏卫视
 https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 #EXTINF:-1 tvg-name="西藏卫视" group-title="🇨🇳IPV4线路",西藏卫视
-http://221.7.175.154:8445/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
+http://58.56.162.102:4466/newlive/live/hls/45/live.m3u8
 #EXTINF:-1 tvg-name="西藏卫视" group-title="🇨🇳IPV4线路",西藏卫视
-http://120.238.84.45:9901/tsfile/live/1077_1.m3u8?key=txiptv&playlive=1&authid=0
+http://go.kdsvip.top/ysp/xzws
 #EXTINF:-1 tvg-name="西藏卫视" group-title="🇨🇳IPV4线路",西藏卫视
 http://120.198.86.186:9901/tsfile/live/1089_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="西藏卫视" group-title="🇨🇳IPV4线路",西藏卫视
-http://58.56.162.102:4466/newlive/live/hls/45/live.m3u8
+http://120.238.84.45:9901/tsfile/live/1077_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="西藏卫视" group-title="🇨🇳IPV4线路",西藏卫视
-http://107.150.60.122/live/xzws.m3u8
-#EXTINF:-1 tvg-name="西藏卫视" group-title="🇨🇳IPV4线路",西藏卫视
-http://38.75.136.137:98/gslb/dsdqpub/xzws.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="西藏卫视" group-title="🇨🇳IPV4线路",西藏卫视
-http://192.151.150.154/live/xzws.m3u8
-#EXTINF:-1 tvg-name="西藏卫视" group-title="🇨🇳IPV4线路",西藏卫视
-http://198.204.228.26/live/xzws.m3u8
+http://60.13.52.236:65500/newlive/live/hls/45/live.m3u8
 #EXTINF:-1 tvg-name="西藏卫视" group-title="🇨🇳IPV4线路",西藏卫视
 http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="西藏卫视" group-title="🇨🇳IPV4线路",西藏卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xzws
-#EXTINF:-1 tvg-name="西藏卫视" group-title="🇨🇳IPV4线路",西藏卫视
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=xzws
-#EXTINF:-1 tvg-name="西藏卫视" group-title="🇨🇳IPV4线路",西藏卫视
-http://206.187.210.30/sf/yt.php?l=1&type=play&id=xzws
-#EXTINF:-1 tvg-name="西藏卫视" group-title="🇨🇳IPV4线路",西藏卫视
-http://218.13.170.98:9901/tsfile/live/0111_1.m3u8
-#EXTINF:-1 tvg-name="陕西卫视" group-title="🇨🇳IPV4线路",陕西卫视
-http://60.13.52.236:65500/newlive/live/hls/38/live.m3u8
-#EXTINF:-1 tvg-name="陕西卫视" group-title="🇨🇳IPV4线路",陕西卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8
-#EXTINF:-1 tvg-name="陕西卫视" group-title="🇨🇳IPV4线路",陕西卫视
-http://45.192.97.170:8880/play/265898.m3u8
-#EXTINF:-1 tvg-name="陕西卫视" group-title="🇨🇳IPV4线路",陕西卫视
-http://by4.nty.tv189.cn/live/tm-yssxws-4000k.m3u8
+http://221.7.175.154:8445/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="陕西卫视" group-title="🇨🇳IPV4线路",陕西卫视
 http://124.90.45.52:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="陕西卫视" group-title="🇨🇳IPV4线路",陕西卫视
-http://112.27.5.218:9901/tsfile/live/faacts/0136_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="陕西卫视" group-title="🇨🇳IPV4线路",陕西卫视
-http://206.187.210.30/sf/yt.php?l=1&type=play&id=snws
-#EXTINF:-1 tvg-name="陕西卫视" group-title="🇨🇳IPV4线路",陕西卫视
-http://173.208.212.130:8181/1080p/snwshd.m3u8
-#EXTINF:-1 tvg-name="陕西卫视" group-title="🇨🇳IPV4线路",陕西卫视
-http://120.238.84.45:9901/tsfile/live/1070_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="陕西卫视" group-title="🇨🇳IPV4线路",陕西卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd
-#EXTINF:-1 tvg-name="陕西卫视" group-title="🇨🇳IPV4线路",陕西卫视
-http://38.75.136.137:98/gslb/dsdqpub/snwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="陕西卫视" group-title="🇨🇳IPV4线路",陕西卫视
-http://38.75.136.137:98/gslb/dsdqpub/sxwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="陕西卫视" group-title="🇨🇳IPV4线路",陕西卫视
-http://198.204.228.26/live/snwshd.m3u8
+http://by4.nty.tv189.cn/live/tm-yssxws-4000k.m3u8
 #EXTINF:-1 tvg-name="陕西卫视" group-title="🇨🇳IPV4线路",陕西卫视
 http://go.kdsvip.top/ysp/sxws
 #EXTINF:-1 tvg-name="陕西卫视" group-title="🇨🇳IPV4线路",陕西卫视
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=snwshd
+http://60.13.52.236:65500/newlive/live/hls/38/live.m3u8
 #EXTINF:-1 tvg-name="陕西卫视" group-title="🇨🇳IPV4线路",陕西卫视
-http://45.192.97.170:8880/play/1878.m3u8
+http://58.56.162.102:4466/newlive/live/hls/29/live.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" group-title="🇨🇳IPV4线路",陕西卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" group-title="🇨🇳IPV4线路",陕西卫视
+http://218.13.139.26:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="陕西卫视" group-title="🇨🇳IPV4线路",陕西卫视
+http://45.192.97.170:8880/play/265898.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" group-title="🇨🇳IPV4线路",陕西卫视
+http://222.89.19.120:808/hls/40/index.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" group-title="🇨🇳IPV4线路",陕西卫视
+http://120.238.84.45:9901/tsfile/live/1070_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="🇨🇳IPV4线路",甘肃卫视
 http://119.62.24.75:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="🇨🇳IPV4线路",甘肃卫视
-https://live.gstv.com.cn/live/oxfhvoy.m3u8
-#EXTINF:-1 tvg-name="甘肃卫视" group-title="🇨🇳IPV4线路",甘肃卫视
 http://60.13.52.236:65500/newlive/live/hls/17/live.m3u8
+#EXTINF:-1 tvg-name="甘肃卫视" group-title="🇨🇳IPV4线路",甘肃卫视
+https://live.gstv.com.cn/live/oxfhvoy.m3u8
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="🇨🇳IPV4线路",甘肃卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="🇨🇳IPV4线路",甘肃卫视
 http://go.kdsvip.top/ysp/gsws
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="🇨🇳IPV4线路",甘肃卫视
-http://120.198.86.186:9901/tsfile/live/1091_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="甘肃卫视" group-title="🇨🇳IPV4线路",甘肃卫视
-http://206.187.210.30/sf/yt.php?l=1&type=play&id=gsws
-#EXTINF:-1 tvg-name="甘肃卫视" group-title="🇨🇳IPV4线路",甘肃卫视
-http://107.150.60.122/live/gswshd.m3u8
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=gsws
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="🇨🇳IPV4线路",甘肃卫视
 http://120.238.84.45:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="🇨🇳IPV4线路",甘肃卫视
-http://192.151.150.154/live/gswshd.m3u8
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=gsws
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="🇨🇳IPV4线路",甘肃卫视
-http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub
+http://120.198.86.186:9901/tsfile/live/1091_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="🇨🇳IPV4线路",甘肃卫视
 http://173.208.212.130:8181/720p/gswshd.m3u8
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="🇨🇳IPV4线路",甘肃卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd
+http://107.150.60.122/live/gswshd.m3u8
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="🇨🇳IPV4线路",甘肃卫视
-http://198.204.228.26/live/gswshd.m3u8
+http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="🇨🇳IPV4线路",甘肃卫视
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=gswshd
-#EXTINF:-1 tvg-name="甘肃卫视" group-title="🇨🇳IPV4线路",甘肃卫视
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=gswshd
-#EXTINF:-1 tvg-name="青海卫视" group-title="🇨🇳IPV4线路",青海卫视
-http://124.90.45.52:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="青海卫视" group-title="🇨🇳IPV4线路",青海卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8
 #EXTINF:-1 tvg-name="青海卫视" group-title="🇨🇳IPV4线路",青海卫视
-http://60.13.52.236:65500/newlive/live/hls/44/live.m3u8
-#EXTINF:-1 tvg-name="青海卫视" group-title="🇨🇳IPV4线路",青海卫视
-http://go.kdsvip.top/ysp/qhws
+http://124.90.45.52:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="青海卫视" group-title="🇨🇳IPV4线路",青海卫视
 http://120.238.84.45:9901/tsfile/live/1073_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="青海卫视" group-title="🇨🇳IPV4线路",青海卫视
-http://120.198.86.186:9901/tsfile/live/1086_1.m3u8?key=txiptv&playlive=1&authid=0
+http://60.13.52.236:65500/newlive/live/hls/44/live.m3u8
+#EXTINF:-1 tvg-name="青海卫视" group-title="🇨🇳IPV4线路",青海卫视
+http://192.151.150.154/live/qhws.m3u8
 #EXTINF:-1 tvg-name="青海卫视" group-title="🇨🇳IPV4线路",青海卫视
 http://107.150.60.122/live/qhws.m3u8
 #EXTINF:-1 tvg-name="青海卫视" group-title="🇨🇳IPV4线路",青海卫视
+http://111.61.236.247:9081/hls/49/index.m3u8
+#EXTINF:-1 tvg-name="青海卫视" group-title="🇨🇳IPV4线路",青海卫视
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=qhws
 #EXTINF:-1 tvg-name="青海卫视" group-title="🇨🇳IPV4线路",青海卫视
+http://38.75.136.137:98/gslb/dsdqbv/qhws.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="青海卫视" group-title="🇨🇳IPV4线路",青海卫视
+http://198.204.228.26/live/qhws.m3u8
+#EXTINF:-1 tvg-name="青海卫视" group-title="🇨🇳IPV4线路",青海卫视
+http://58.56.162.102:4466/newlive/live/hls/42/live.m3u8
+#EXTINF:-1 tvg-name="青海卫视" group-title="🇨🇳IPV4线路",青海卫视
+http://218.13.139.26:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="青海卫视" group-title="🇨🇳IPV4线路",青海卫视
 http://206.187.210.30/sf/yt.php?l=0&type=play&id=qhws
+#EXTINF:-1 tvg-name="青海卫视" group-title="🇨🇳IPV4线路",青海卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="🇨🇳IPV4线路",宁夏卫视
 http://61.138.99.166:10080/hls/93/index.m3u8
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="🇨🇳IPV4线路",宁夏卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NINGXIA/G_NINGXIA.m3u8
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="🇨🇳IPV4线路",宁夏卫视
-http://111.61.236.247:9081/hls/51/index.m3u8
+http://60.13.52.236:65500/newlive/live/hls/46/live.m3u8
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="🇨🇳IPV4线路",宁夏卫视
-http://go.kdsvip.top/ysp/nxws
+http://111.61.236.247:9081/hls/51/index.m3u8
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="🇨🇳IPV4线路",宁夏卫视
 http://58.56.162.102:4466/newlive/live/hls/43/live.m3u8
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="🇨🇳IPV4线路",宁夏卫视
-http://120.238.84.45:9901/tsfile/live/1076_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="宁夏卫视" group-title="🇨🇳IPV4线路",宁夏卫视
-http://60.13.52.236:65500/newlive/live/hls/46/live.m3u8
+http://go.kdsvip.top/ysp/nxws
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="🇨🇳IPV4线路",宁夏卫视
 http://124.90.45.52:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="🇨🇳IPV4线路",宁夏卫视
@@ -1092,90 +930,94 @@ http://120.198.86.186:9901/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="🇨🇳IPV4线路",宁夏卫视
 http://107.150.60.122/live/nxws.m3u8
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="🇨🇳IPV4线路",宁夏卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nxws
-#EXTINF:-1 tvg-name="宁夏卫视" group-title="🇨🇳IPV4线路",宁夏卫视
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=nxws
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="🇨🇳IPV4线路",宁夏卫视
+http://120.238.84.45:9901/tsfile/live/1076_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="🇨🇳IPV4线路",宁夏卫视
 http://118.193.115.2:9901/tsfile/live/0112_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="新疆卫视" group-title="🇨🇳IPV4线路",新疆卫视
 http://119.62.24.75:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="新疆卫视" group-title="🇨🇳IPV4线路",新疆卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XINJIANG/G_XINJIANG.m3u8
-#EXTINF:-1 tvg-name="新疆卫视" group-title="🇨🇳IPV4线路",新疆卫视
 http://8.138.7.223/so/tool/live/20261201111421_00017.m3u8
 #EXTINF:-1 tvg-name="新疆卫视" group-title="🇨🇳IPV4线路",新疆卫视
-http://go.kdsvip.top/ysp/xjws
-#EXTINF:-1 tvg-name="新疆卫视" group-title="🇨🇳IPV4线路",新疆卫视
-http://120.198.86.186:9901/tsfile/live/1090_1.m3u8?key=txiptv&playlive=1&authid=0
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XINJIANG/G_XINJIANG.m3u8
 #EXTINF:-1 tvg-name="新疆卫视" group-title="🇨🇳IPV4线路",新疆卫视
 http://58.56.162.102:4466/newlive/live/hls/44/live.m3u8
 #EXTINF:-1 tvg-name="新疆卫视" group-title="🇨🇳IPV4线路",新疆卫视
-http://107.150.60.122/live/xjws.m3u8
+http://go.kdsvip.top/ysp/xjws
 #EXTINF:-1 tvg-name="新疆卫视" group-title="🇨🇳IPV4线路",新疆卫视
-http://118.193.115.2:9901/tsfile/live/0110_1.m3u8?key=txiptv
+http://live.wjyanghu.com/live/CH1.m3u8
+#EXTINF:-1 tvg-name="新疆卫视" group-title="🇨🇳IPV4线路",新疆卫视
+http://120.198.86.186:9901/tsfile/live/1090_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="新疆卫视" group-title="🇨🇳IPV4线路",新疆卫视
+http://38.75.136.137:98/gslb/dsdqbv/xjws.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="新疆卫视" group-title="🇨🇳IPV4线路",新疆卫视
+http://183.11.239.36:808/hls/65/index.m3u8
+#EXTINF:-1 tvg-name="新疆卫视" group-title="🇨🇳IPV4线路",新疆卫视
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=xjws
 #EXTINF:-1 tvg-name="CCTV1" group-title="🇨🇳组播线路",CCTV1
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv1hd/600/index.m3u8?msisdn=20261219200134f2933a8d46a64da5b786bb18e4942f9d&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261219200134&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=218.28.233.106&SecurityKey=20261219200134&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=e322f569f623320bb3f403bf28074daf
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv1hd/600/index.m3u8?msisdn=20261220073458dbbc28af724c4cf38ef58e3494442b29&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261220073458&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=218.28.233.106&SecurityKey=20261220073458&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=0e50c680bf44f43400d796bee5b203bd
 #EXTINF:-1 tvg-name="CCTV2" group-title="🇨🇳组播线路",CCTV2
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv2hd/600/index.m3u8?msisdn=20261219200050c197a66eba9b4adea51c19135c8a1a4f&mdspid=&spid=699004&netType=0&sid=5500346945&pid=2028597139&timestamp=20261219200050&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=631780532&ParentNodeID=-99&assertID=5500346945&client_ip=218.28.233.106&SecurityKey=20261219200050&promotionId=&mvid=5101064231&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=cd235491bd88378a745e87e31c5909e1
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv2hd/600/index.m3u8?msisdn=202612200800507efdae9ac7b448fe8494f177f4ae17c8&mdspid=&spid=699004&netType=0&sid=5500346945&pid=2028597139&timestamp=20261220080050&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=631780532&ParentNodeID=-99&assertID=5500346945&client_ip=218.28.233.106&SecurityKey=20261220080050&promotionId=&mvid=5101064231&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=1ce1fb75233099c7856ad0dca0d2378b
 #EXTINF:-1 tvg-name="CCTV3" group-title="🇨🇳组播线路",CCTV3
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv3hd/1000/index.m3u8?msisdn=20261219174845324b09baf9f94fe5a617d85ff4e93fd3&mdspid=&spid=699004&netType=0&sid=5500212864&pid=2028597139&timestamp=20261219174845&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878271&ParentNodeID=-99&assertID=5500212864&client_ip=218.28.233.106&SecurityKey=20261219174845&promotionId=&mvid=5100001683&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=b4fce1250d480c6ff3b06dcec5ddfe57
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv3hd/1000/index.m3u8?msisdn=20261220093255196a257879154e1c89c2c1685c09ffe5&mdspid=&spid=699004&netType=0&sid=5500212864&pid=2028597139&timestamp=20261220093255&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878271&ParentNodeID=-99&assertID=5500212864&client_ip=218.28.233.106&SecurityKey=20261220093255&promotionId=&mvid=5100001683&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=9eca606ae8e82f95018b6c7bc7bfae82
 #EXTINF:-1 tvg-name="CCTV4" group-title="🇨🇳组播线路",CCTV4
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv4hd/600/index.m3u8?msisdn=20261219180057a8ad2250d2d04a5c9e4e84f598c87202&mdspid=&spid=699004&netType=0&sid=5500346947&pid=2028597139&timestamp=20261219180057&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=631780421&ParentNodeID=-99&assertID=5500346947&client_ip=218.28.233.106&SecurityKey=20261219180057&promotionId=&mvid=5101064235&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=b2df9406dd9604043293959d921f35b2
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv4hd/600/index.m3u8?msisdn=202612200800569e2870ef22e64fbb8c2a676f28dd3547&mdspid=&spid=699004&netType=0&sid=5500346947&pid=2028597139&timestamp=20261220080056&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=631780421&ParentNodeID=-99&assertID=5500346947&client_ip=218.28.233.106&SecurityKey=20261220080056&promotionId=&mvid=5101064235&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8f171659d5a33f80559cd92218743216
 #EXTINF:-1 tvg-name="CCTV5" group-title="🇨🇳组播线路",CCTV5
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv5hdnew/600/index.m3u8?msisdn=20261219183921480c456d732846628fc0262e1c61be09&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261219183921&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=218.28.233.106&SecurityKey=20261219183921&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=b862b33a09ff31d8f3ce0eb68ca64d9e
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv5hdnew/600/index.m3u8?msisdn=20261220092824766dc394055a4cb887da56fe46be1d3d&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261220092824&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=218.28.233.106&SecurityKey=20261220092824&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=c67f230375e4ccc373b96ea5652ac940
 #EXTINF:-1 tvg-name="CCTV5+" group-title="🇨🇳组播线路",CCTV5+
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv5plusnew/600/index.m3u8?msisdn=2026121918024423b810008f7a49268d9c6a027950138f&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261219180244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=218.28.233.106&SecurityKey=20261219180244&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=133e2760e4fc3395b826d26c9aaed8fb
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv5plusnew/600/index.m3u8?msisdn=2026122010024435e3ebb350bd4852ac622dd7976fba1e&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261220100244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=218.28.233.106&SecurityKey=20261220100244&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8a9af85820c5ac0d6b1ebf65a20ce0bd
 #EXTINF:-1 tvg-name="CCTV6" group-title="🇨🇳组播线路",CCTV6
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv6hd/1000/index.m3u8?msisdn=202612191907536b4d5ad523364cfb834d71e82770ea31&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261219190753&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=218.28.233.106&SecurityKey=20261219190753&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=cb10dc465e100c5c833e5ff16cda66bb
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv6hd/1000/index.m3u8?msisdn=20261220094222fda75a412b9e44d09e6e8d969f7b7ecc&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261220094222&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=218.28.233.106&SecurityKey=20261220094222&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=deb9efa5a1a27982bd488386fe804fe5
 #EXTINF:-1 tvg-name="CCTV7" group-title="🇨🇳组播线路",CCTV7
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv7hd/50/index.m3u8?msisdn=20261219200108bdec0b82f29d4fb8bbe45f539b04921a&mdspid=&spid=699004&netType=0&sid=5501083622&pid=2028597139&timestamp=20261219200108&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168121&ParentNodeID=-99&assertID=5501083622&client_ip=218.28.233.106&SecurityKey=20261219200108&promotionId=&mvid=5102910278&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=f9f170b381f538e27d824ce527f641aa
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv7hd/50/index.m3u8?msisdn=20261220080106d20f2219a35e459298d2eac843a8221d&mdspid=&spid=699004&netType=0&sid=5501083622&pid=2028597139&timestamp=20261220080106&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168121&ParentNodeID=-99&assertID=5501083622&client_ip=218.28.233.106&SecurityKey=20261220080106&promotionId=&mvid=5102910278&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=3589519ed2cef11451f0b2b117ed1ec0
 #EXTINF:-1 tvg-name="CCTV8" group-title="🇨🇳组播线路",CCTV8
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv8hd/1000/index.m3u8?msisdn=20261219180244aa3649c7294d403faf92327923ed57c8&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261219180244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=218.28.233.106&SecurityKey=20261219180244&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=b881b232edb42181bd76d352bc6f0edc
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv8hd/1000/index.m3u8?msisdn=2026122010024490bef4ede9ee49088945cd0bc32d68a1&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261220100244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=218.28.233.106&SecurityKey=20261220100244&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=0e14a98746e8bc0bdc11ac6f1380b32c
 #EXTINF:-1 tvg-name="CCTV9" group-title="🇨🇳组播线路",CCTV9
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv9hd/50/index.m3u8?msisdn=20261219192907053c16a25bbf446fb442f23663805172&mdspid=&spid=699004&netType=0&sid=5501083624&pid=2028597139&timestamp=20261219192907&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168140&ParentNodeID=-99&assertID=5501083624&client_ip=218.28.233.106&SecurityKey=20261219192907&promotionId=&mvid=5102910384&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=e8765c65b24e1bb80a749ddc089456f7
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv9hd/50/index.m3u8?msisdn=20261220073421ec9578e7d5864eb89276da083a475520&mdspid=&spid=699004&netType=0&sid=5501083624&pid=2028597139&timestamp=20261220073421&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168140&ParentNodeID=-99&assertID=5501083624&client_ip=218.28.233.106&SecurityKey=20261220073421&promotionId=&mvid=5102910384&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=a621d35ff1c03f53bd419a3a6a9403f2
 #EXTINF:-1 tvg-name="CCTV10" group-title="🇨🇳组播线路",CCTV10
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv10hd/1000/index.m3u8?msisdn=20261219180118bb2c2c542fa74f82aecea5eca04a9405&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20261219180118&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=218.28.233.106&SecurityKey=20261219180118&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=e626217583486b80b06621bd9676a4af
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv10hd/1000/index.m3u8?msisdn=202612201001181c084cff3ee84c8d8860461df1a823dd&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20261220100118&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=218.28.233.106&SecurityKey=20261220100118&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=9ae39a8a35db6b02ba71b7ea59fbaf3e
 #EXTINF:-1 tvg-name="CCTV11" group-title="🇨🇳组播线路",CCTV11
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cctv11hd/50/20200103/index.m3u8?msisdn=2026121918012101975865ae214254975fcc6e1f677e1c&mdspid=&spid=699004&netType=0&sid=5500988610&pid=2028597139&timestamp=20261219180121&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=667987558&ParentNodeID=-99&assertID=5500988610&client_ip=218.28.233.106&SecurityKey=20261219180121&promotionId=&mvid=5102751362&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=127a7ee486ebcf02318599e1fdd7f914
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cctv11hd/50/20200103/index.m3u8?msisdn=202612200717559fbded8acaad44599a4ca6419aebe816&mdspid=&spid=699004&netType=0&sid=5500988610&pid=2028597139&timestamp=20261220071755&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=667987558&ParentNodeID=-99&assertID=5500988610&client_ip=218.28.233.106&SecurityKey=20261220071755&promotionId=&mvid=5102751362&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=987a553c1cd8384514af91ce2f1703d4
 #EXTINF:-1 tvg-name="CCTV12" group-title="🇨🇳组播线路",CCTV12
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv12hd/50/index.m3u8?msisdn=2026121918024555c054d4ad0447848422e3e7df789866&mdspid=&spid=699004&netType=0&sid=5501083627&pid=2028597139&timestamp=20261219180245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168185&ParentNodeID=-99&assertID=5501083627&client_ip=218.28.233.106&SecurityKey=20261219180245&promotionId=&mvid=5102910389&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=df86c2fd12163f11551e61b003d290d4
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv12hd/50/index.m3u8?msisdn=2026122010024524f0d2de5dae433380a454976b3b1c05&mdspid=&spid=699004&netType=0&sid=5501083627&pid=2028597139&timestamp=20261220100245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168185&ParentNodeID=-99&assertID=5501083627&client_ip=218.28.233.106&SecurityKey=20261220100245&promotionId=&mvid=5102910389&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=decdc725916c2ee505e3656cb06c2b3b
 #EXTINF:-1 tvg-name="CCTV13" group-title="🇨🇳组播线路",CCTV13
-http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/cctv13/1000/index.m3u8?msisdn=202612191900082ab115588d4042d59e2da099a3e5c53a&mdspid=&spid=699004&netType=0&sid=2202208864&pid=2028597139&timestamp=20261219190008&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608807423&ParentNodeID=-99&assertID=2202208864&client_ip=218.28.233.106&SecurityKey=20261219190008&promotionId=&mvid=2202208864&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=f8f092703b5cf947d311d43726d20b59
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/cctv13/1000/index.m3u8?msisdn=20261220080110f08f14f688a84178aadcaad06d9bf9fa&mdspid=&spid=699004&netType=0&sid=2202208864&pid=2028597139&timestamp=20261220080110&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608807423&ParentNodeID=-99&assertID=2202208864&client_ip=218.28.233.106&SecurityKey=20261220080110&promotionId=&mvid=2202208864&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ab75caec6e11ea1c210854ab51332b45
 #EXTINF:-1 tvg-name="CCTV14" group-title="🇨🇳组播线路",CCTV14
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv14hd/1000/index.m3u8?msisdn=20261219190832be97b7c82ff04d6b864d6e6223069f3d&mdspid=&spid=699004&netType=0&sid=5500212875&pid=2028597139&timestamp=20261219190832&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878440&ParentNodeID=-99&assertID=5500212875&client_ip=218.28.233.106&SecurityKey=20261219190832&promotionId=&mvid=5100001697&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=12f9105c3a71f689139c71aa4572b8a2
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv14hd/1000/index.m3u8?msisdn=202612200801233acc705fe0fc44b3a2f836d0e7cf5b17&mdspid=&spid=699004&netType=0&sid=5500212875&pid=2028597139&timestamp=20261220080123&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878440&ParentNodeID=-99&assertID=5500212875&client_ip=218.28.233.106&SecurityKey=20261220080123&promotionId=&mvid=5100001697&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=09ac1ad6ea99fc8955a6c9b303dc314e
 #EXTINF:-1 tvg-name="CCTV15" group-title="🇨🇳组播线路",CCTV15
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv15hd/50/index.m3u8?msisdn=2026121918024589458cc837d744be95daad3113fb44d7&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20261219180245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=218.28.233.106&SecurityKey=20261219180245&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=acda4790f673d4b8c08b131505e9b86d
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv15hd/50/index.m3u8?msisdn=20261220100245d1d6aaa54da34c2b850865cd8eeb7586&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20261220100245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=218.28.233.106&SecurityKey=20261220100245&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=04c586bed86c3a05b0736c52a5a8bac7
 #EXTINF:-1 tvg-name="CCTV17" group-title="🇨🇳组播线路",CCTV17
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv17hd/50/index.m3u8?msisdn=20261219180245c0062084da6245b2aba032801769e904&mdspid=&spid=699004&netType=0&sid=5501083631&pid=2028597139&timestamp=20261219180245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168256&ParentNodeID=-99&assertID=5501083631&client_ip=218.28.233.106&SecurityKey=20261219180245&promotionId=&mvid=5102910396&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=12b41f07a1f61359da85feee810c1061
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv17hd/50/index.m3u8?msisdn=20261220100245b2ddf2e1b1c0403c8878428abe90585b&mdspid=&spid=699004&netType=0&sid=5501083631&pid=2028597139&timestamp=20261220100245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168256&ParentNodeID=-99&assertID=5501083631&client_ip=218.28.233.106&SecurityKey=20261220100245&promotionId=&mvid=5102910396&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=fdf9955445d3e71f62d39c3dad5a46e4
 #EXTINF:-1 tvg-name="北京卫视" group-title="🇨🇳组播线路",北京卫视
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/bjws/50/20251127/index.m3u8?msisdn=20261219200047dedef891a53046ea86a3dcc2982d2f11&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20261219200047&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=218.28.233.106&SecurityKey=20261219200047&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=da993e836d115b7ab3d2bc48d535699f
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/bjws/50/20251127/index.m3u8?msisdn=20261220073454e9a9dec460d149e9959919fe7a326ff9&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20261220073454&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=218.28.233.106&SecurityKey=20261220073454&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=6beec58346d7989469509310b32f1455
 #EXTINF:-1 tvg-name="河北卫视" group-title="🇨🇳组播线路",河北卫视
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/hbws/50/20251225/index.m3u8?msisdn=20261219190749cecf47d6de134ac6b5dc3cd51c39c429&mdspid=&spid=600725&netType=0&sid=5910022316&pid=2028597139&timestamp=20261219190749&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=962042070&ParentNodeID=-99&assertID=5910022316&client_ip=218.28.233.106&SecurityKey=20261219190749&promotionId=&mvid=5900006782&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=753979383b1b01ef63f221ff59854205
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/hbws/50/20251225/index.m3u8?msisdn=2026122009421896a7d9d671d14e2083336ffd8d0d4bb1&mdspid=&spid=600725&netType=0&sid=5910022316&pid=2028597139&timestamp=20261220094218&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=962042070&ParentNodeID=-99&assertID=5910022316&client_ip=218.28.233.106&SecurityKey=20261220094218&promotionId=&mvid=5900006782&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=56d42e4ba52edca0e3d0eb1dee4ae08a
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="🇨🇳组播线路",辽宁卫视
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/liaoningwshd/1000/index.m3u8?msisdn=2026121918024862778ae0624148c2914bd0489aae9360&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261219180248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=218.28.233.106&SecurityKey=20261219180248&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=be58589681aae01982e0482f218e1b8a
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/liaoningwshd/1000/index.m3u8?msisdn=20261220100248c633363ea3ee42d68f2e66e9c910ac1a&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261220100248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=218.28.233.106&SecurityKey=20261220100248&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8d4ee086dd0304944f6e84ca91706bce
 #EXTINF:-1 tvg-name="吉林卫视" group-title="🇨🇳组播线路",吉林卫视
-http://hlsztemgsplive.miguvideo.com:8080/envivo_v/2018/SD/jilin/1000/index.m3u8?msisdn=202612191802497e6b380afdad40c9a382b093124f73b6&mdspid=&spid=600633&netType=0&sid=5910022164&pid=2028597139&timestamp=20261219180249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=947472500&ParentNodeID=-99&assertID=5910022164&client_ip=218.28.233.106&SecurityKey=20261219180249&promotionId=&mvid=5900004357&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=6609ab7a6b9d75a04a7df499d7c7e2d0
+http://hlsztemgsplive.miguvideo.com:8080/envivo_v/2018/SD/jilin/1000/index.m3u8?msisdn=20261220100248e6b3169d05a14efa8088442e730035ab&mdspid=&spid=600633&netType=0&sid=5910022164&pid=2028597139&timestamp=20261220100248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=947472500&ParentNodeID=-99&assertID=5910022164&client_ip=218.28.233.106&SecurityKey=20261220100248&promotionId=&mvid=5900004357&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=909cf4857b2bd7b96aef38a9fc77f443
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="🇨🇳组播线路",黑龙江卫视
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/nxjj/50/20251225/index.m3u8?msisdn=20261219200245d929d5f0cd514b11b398854fc74eada9&mdspid=&spid=600697&netType=0&sid=5910022409&pid=2028597139&timestamp=20261219200245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=738906901&ParentNodeID=-99&assertID=5910022409&client_ip=218.28.233.106&SecurityKey=20261219200245&promotionId=&mvid=5900004349&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=d8c68239925037e7c0de7a9612b70a76
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/nxjj/50/20251225/index.m3u8?msisdn=20261220080245ef375603fe29413bb046881da795f6bc&mdspid=&spid=600697&netType=0&sid=5910022409&pid=2028597139&timestamp=20261220080245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=738906901&ParentNodeID=-99&assertID=5910022409&client_ip=218.28.233.106&SecurityKey=20261220080245&promotionId=&mvid=5900004349&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=c3dd5b732749fbf279f8638b75fa73e9
 #EXTINF:-1 tvg-name="东方卫视" group-title="🇨🇳组播线路",东方卫视
-http://hlsztemgsplive.miguvideo.com:8080/wd_r4/dfl/dongfangwshd/600/index.m3u8?msisdn=20261219180248d30a421bbb87430eb0c6a99fdd6763d2&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261219180248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=218.28.233.106&SecurityKey=20261219180248&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=f95cfe51cc0b20a091bce4912d076231
+http://hlsztemgsplive.miguvideo.com:8080/wd_r4/dfl/dongfangwshd/600/index.m3u8?msisdn=2026122010024888058f3efe4847f3b86a238d927350a2&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261220100248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=218.28.233.106&SecurityKey=20261220100248&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=17e812e87e4fb9a4e867019110bccb8e
 #EXTINF:-1 tvg-name="江苏卫视" group-title="🇨🇳组播线路",江苏卫视
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/jiangsuhd/600/index.m3u8?msisdn=20261219180248fec0b0ef9fb744d092fc968163be96af&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261219180248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=218.28.233.106&SecurityKey=20261219180248&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8282a5f39252ab07affc20f7633d4200
-#EXTINF:-1 tvg-name="东南卫视" group-title="🇨🇳组播线路",东南卫视
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/dongnanws/50/20230724/index.m3u8?msisdn=20261219182249a9261ce4d9f94f2db20965fa22131e03&mdspid=&spid=600717&netType=0&sid=5910022182&pid=2028597139&timestamp=20261219182249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=849116810&ParentNodeID=-99&assertID=5910022182&client_ip=218.28.233.106&SecurityKey=20261219182249&promotionId=&mvid=5900006229&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=e7972dd720153a6b43ff196a2967aab8
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/jiangsuhd/600/index.m3u8?msisdn=20261220071759165491bfb5fd49539dd9247c85e7172e&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261220071759&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=218.28.233.106&SecurityKey=20261220071759&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=96576bda5d8a8ae08b678a4391a0ba47
 #EXTINF:-1 tvg-name="江西卫视" group-title="🇨🇳组播线路",江西卫视
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jxwshd/50/20190820/index.m3u8?msisdn=20261219180248d198a5488b5a441d8c9bb55f8182a021&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261219180248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=218.28.233.106&SecurityKey=20261219180248&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=7dcc28dc4060c03b36d9d91674d11d35
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jxwshd/50/20190820/index.m3u8?msisdn=20261220100248c9a8edcb6ede466086b92632e7fb85aa&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261220100248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=218.28.233.106&SecurityKey=20261220100248&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=72fa6fb1e0a59a670570ab8a6a339bab
 #EXTINF:-1 tvg-name="河南卫视" group-title="🇨🇳组播线路",河南卫视
-http://hlsztemgsplive.miguvideo.com:8080/wd-henanwssd-600/index.m3u8?msisdn=20261219180249d519aa350263454aad5bd71d6a43ea94&mdspid=&spid=600633&netType=0&sid=5910021585&pid=2028597139&timestamp=20261219180249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=790187291&ParentNodeID=-99&assertID=5910021585&client_ip=218.28.233.106&SecurityKey=20261219180249&promotionId=&mvid=5900005706&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=bfd06678e4d8f94e7d803a126840a882
+http://hlsztemgsplive.miguvideo.com:8080/wd-henanwssd-600/index.m3u8?msisdn=2026122010024803f4f786a71e4877b8d2a9be955a163b&mdspid=&spid=600633&netType=0&sid=5910021585&pid=2028597139&timestamp=20261220100248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=790187291&ParentNodeID=-99&assertID=5910021585&client_ip=218.28.233.106&SecurityKey=20261220100248&promotionId=&mvid=5900005706&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=69f8a8ce8dfaf0cd15847ca2b9931171
 #EXTINF:-1 tvg-name="湖北卫视" group-title="🇨🇳组播线路",湖北卫视
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/hubeiwshd/1000/index.m3u8?msisdn=20261219192937e785952762e84f37a77e3372934a06e6&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261219192937&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=218.28.233.106&SecurityKey=20261219192937&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=83e8a73094bda0b3d4d41ba9444378ef
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/hubeiwshd/1000/index.m3u8?msisdn=20261220073417160744849d704a48b3a5203d7e4425bb&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261220073417&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=218.28.233.106&SecurityKey=20261220073417&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ba51261f4ae766ec21d26cce80aa5ae2
 #EXTINF:-1 tvg-name="广东卫视" group-title="🇨🇳组播线路",广东卫视
-http://hlsztemgsplive.miguvideo.com:8080/ws_w/2018/gdws/gdws711/1000/index.m3u8?msisdn=202612192000576f1c73a0ae7748bdb5090a48ceeec82b&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20261219200057&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=218.28.233.106&SecurityKey=20261219200057&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=5c34d635d456d597e435cf4d37909258
+http://hlsztemgsplive.miguvideo.com:8080/ws_w/2018/gdws/gdws711/1000/index.m3u8?msisdn=20261220080244f04a58139e4840efad09ae2f4677a832&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20261220080244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=218.28.233.106&SecurityKey=20261220080244&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ea24dd3851f8a69016af365cd299df7b
 #EXTINF:-1 tvg-name="海南卫视" group-title="🇨🇳组播线路",海南卫视
-http://hlsztemgsplive.miguvideo.com:8080/envivo_x/SD/lvyou/711/index.m3u8?msisdn=20261219183925d8539623f8de4e5b82ed21683070f4c2&mdspid=&spid=600633&netType=0&sid=5910022165&pid=2028597139&timestamp=20261219183925&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=947472502&ParentNodeID=-99&assertID=5910022165&client_ip=218.28.233.106&SecurityKey=20261219183925&promotionId=&mvid=5900004359&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=d1f39f27ba415005a4aebf49b04ca80b
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/SD/lvyou/711/index.m3u8?msisdn=202612200928129b256dd435d341999f2307946ca6a935&mdspid=&spid=600633&netType=0&sid=5910022165&pid=2028597139&timestamp=20261220092812&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=947472502&ParentNodeID=-99&assertID=5910022165&client_ip=218.28.233.106&SecurityKey=20261220092812&promotionId=&mvid=5900004359&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=3a2951a4d24644ad5f2d30cf5411e9ab
 #EXTINF:-1 tvg-name="重庆卫视" group-title="🇨🇳组播线路",重庆卫视
-http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/chongqing/1000/index.m3u8?msisdn=20261219180249160adf51ce3241e190de64985293493e&mdspid=&spid=600697&netType=0&sid=5910022305&pid=2028597139&timestamp=20261219180249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=738910914&ParentNodeID=-99&assertID=5910022305&client_ip=218.28.233.106&SecurityKey=20261219180249&promotionId=&mvid=5900004329&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=166337e9b5a7bfa3a0b19b731488cb42
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/chongqing/1000/index.m3u8?msisdn=20261220100249b57d6be5a01048f688e750e4ed74b2fe&mdspid=&spid=600697&netType=0&sid=5910022305&pid=2028597139&timestamp=20261220100249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=738910914&ParentNodeID=-99&assertID=5910022305&client_ip=218.28.233.106&SecurityKey=20261220100249&promotionId=&mvid=5900004329&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=5ba98abc9cade79cbc5c6db6d163ef85
+#EXTINF:-1 tvg-name="陕西卫视" group-title="🇨🇳组播线路",陕西卫视
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/shan3xiws/50/20220809/index.m3u8?msisdn=202612200801537a04f12193aa4b239c029583ad2c253b&mdspid=&spid=600633&netType=0&sid=5910020475&pid=2028597139&timestamp=20261220080153&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=738910838&ParentNodeID=-99&assertID=5910020475&client_ip=218.28.233.106&SecurityKey=20261220080153&promotionId=&mvid=5900004331&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=34a76b49543af7d51ebfdc5a086bf21b
 #EXTINF:-1 tvg-name="青海卫视" group-title="🇨🇳组播线路",青海卫视
-http://hlsztemgsplive.miguvideo.com:8080/envivo_w/2018/SD/qinghai/1000/index.m3u8?msisdn=20261219180249649dc6b22f774c6cac5ec71db2899f6e&mdspid=&spid=600633&netType=0&sid=5910022166&pid=2028597139&timestamp=20261219180249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=947472506&ParentNodeID=-99&assertID=5910022166&client_ip=218.28.233.106&SecurityKey=20261219180249&promotionId=&mvid=5900004353&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=50aa4d22d1a3810d8ce8c1f1cf83a45e
+http://hlsztemgsplive.miguvideo.com:8080/envivo_w/2018/SD/qinghai/1000/index.m3u8?msisdn=202612201002497baf2d6075cc431cbe214935b4ab8d6a&mdspid=&spid=600633&netType=0&sid=5910022166&pid=2028597139&timestamp=20261220100249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=947472506&ParentNodeID=-99&assertID=5910022166&client_ip=218.28.233.106&SecurityKey=20261220100249&promotionId=&mvid=5900004353&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=881f794a933006a46b3d028fc0fa0d9c
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="🇨🇳组播线路",宁夏卫视
-http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/ningxia/1000/index.m3u8?msisdn=202612192002459a6f82a2441c41e2884175bf301c45e1&mdspid=&spid=600697&netType=0&sid=5910022262&pid=2028597139&timestamp=20261219200245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=738910535&ParentNodeID=-99&assertID=5910022262&client_ip=218.28.233.106&SecurityKey=20261219200245&promotionId=&mvid=5900004337&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=c8f72451d324a2424d9a45aec8dfe360
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/ningxia/1000/index.m3u8?msisdn=20261220080245d81a4778a5a14f75a653be9761ec2c40&mdspid=&spid=600697&netType=0&sid=5910022262&pid=2028597139&timestamp=20261220080245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=738910535&ParentNodeID=-99&assertID=5910022262&client_ip=218.28.233.106&SecurityKey=20261220080245&promotionId=&mvid=5900004337&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=5b66b13a3ed63199eb85ec5b3a66fecb
